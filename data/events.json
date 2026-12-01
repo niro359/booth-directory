@@ -217,7 +217,7 @@
     "sourceUrl": "https://animematsuri.com/artist-alley/",
     "lastVerified": "2026-08-05",
     "status": "verified",
-    "notes": "Anime and Japanese culture convention with a large artist alley and separate dealer hall. Table assignment by registration order. Corrected from a stale March placeholder — Anime Matsuri actually runs in July; the 2026 edition (Jul 23-26) is confirmed and uncancelled, and 2027 is set for Jul 22-25 (per Eventbrite, though organizers note dates may shift). Applications open Sept 8 with price tiers increasing Dec 1/Mar 1/Apr 1/Jun 1 - exact table price not published outside the application form, so the $380 figure and Dec 1 \"deadline\" (first price-increase date) are best-effort estimates. Public admission tiers are $65 Fri/$70 Sat/$45 Sun from the official badge page, but tied to the just-completed 2026 dates and carried as reference pricing since 2027 isn't priced yet.\n\n2026-11-20: checked animematsuri.com/artist-alley: page still shows the 2026 schedule (apps live Sept 8; price increases Dec 1/Mar 1/Apr 1/Jun 1; AM2026 Jul 23-26). Nothing posted for 2027 yet; lastVerified not bumped. Dec 1 is a price tier, not a close (see NEEDS-LINH).\n2026-11-24: animematsuri.com/artist-alley still shows the AM2026 schedule (Jul 23-26, 2026; apps live Sept 8; price increases Dec 1/Mar 1/Apr 1/Jun 1); no 2027 page or close date. lastVerified not bumped; still a price tier, not a deadline."
+    "notes": "Anime and Japanese culture convention with a large artist alley and separate dealer hall. Table assignment by registration order. Corrected from a stale March placeholder — Anime Matsuri actually runs in July; the 2026 edition (Jul 23-26) is confirmed and uncancelled, and 2027 is set for Jul 22-25 (per Eventbrite, though organizers note dates may shift). Applications open Sept 8 with price tiers increasing Dec 1/Mar 1/Apr 1/Jun 1 - exact table price not published outside the application form, so the $380 figure and Dec 1 \"deadline\" (first price-increase date) are best-effort estimates. Public admission tiers are $65 Fri/$70 Sat/$45 Sun from the official badge page, but tied to the just-completed 2026 dates and carried as reference pricing since 2027 isn't priced yet.\n\n2026-11-20: checked animematsuri.com/artist-alley: page still shows the 2026 schedule (apps live Sept 8; price increases Dec 1/Mar 1/Apr 1/Jun 1; AM2026 Jul 23-26). Nothing posted for 2027 yet; lastVerified not bumped. Dec 1 is a price tier, not a close (see NEEDS-LINH).\n2026-11-24: animematsuri.com/artist-alley still shows the AM2026 schedule (Jul 23-26, 2026; apps live Sept 8; price increases Dec 1/Mar 1/Apr 1/Jun 1); no 2027 page or close date. lastVerified not bumped; still a price tier, not a deadline.\n\n2026-12-01: animematsuri.com/artist-alley still shows only the AM2026 schedule (Jul 23-26, 2026; price increases Dec 1/Mar 1/Apr 1/Jun 1); no 2027 page, price or close date. lastVerified not bumped. From tomorrow the Dec 1 price tier is a past date (see NEEDS-LINH)."
   },
   {
     "id": 11,
@@ -593,9 +593,9 @@
     "tags": ["maker faire", "free", "stem", "family friendly", "no vendor fee"],
     "desc": "Free, grant-funded maker showcase at the Frisco Discovery Center and Public Library, Sat Jan 23. No cost for makers or visitors; register by Dec 18 for priority placement (late registration to Jan 8).",
     "sourceUrl": "https://mindstretchingfun.org/frisco-maker-fest/",
-    "lastVerified": "2026-11-09",
+    "lastVerified": "2026-12-01",
     "status": "verified",
-    "notes": "Free, all-ages maker showcase at the Frisco Discovery Center / Sci-Tech Discovery Center, grant-funded so there is genuinely no fee for makers or attendees. The 2026 edition ran Jan 31, 2026 (regular registration closed Dec 15, 2025, late registration to Jan 5, 2026) - that date has already passed as of this listing's verification, so the Jan 30, 2027 date and Dec 15, 2026 deadline shown here are estimated based on the prior year's pattern, not yet officially announced. Open to any \"maker\" - digital, physical, arts, or music - with December applicants getting priority placement (not a formal jury). Indoor, with overflow to the adjacent Sci-Tech museum galleries. Attendance is unconfirmed - no official figure published; 3,000 is a rough estimate for a single-day free family STEM/maker event of this scale.\n\nVerified 2026-11-09 against mindstretchingfun.org/frisco-maker-fest (renamed from Maker Faire; Sat Jan 23, 10-4; free to makers and guests; regular registration through Dec 18, late through Jan 8)."
+    "notes": "Free, all-ages maker showcase at the Frisco Discovery Center / Sci-Tech Discovery Center, grant-funded so there is genuinely no fee for makers or attendees. The 2026 edition ran Jan 31, 2026 (regular registration closed Dec 15, 2025, late registration to Jan 5, 2026) - that date has already passed as of this listing's verification, so the Jan 30, 2027 date and Dec 15, 2026 deadline shown here are estimated based on the prior year's pattern, not yet officially announced. Open to any \"maker\" - digital, physical, arts, or music - with December applicants getting priority placement (not a formal jury). Indoor, with overflow to the adjacent Sci-Tech museum galleries. Attendance is unconfirmed - no official figure published; 3,000 is a rough estimate for a single-day free family STEM/maker event of this scale.\n\nVerified 2026-11-09 against mindstretchingfun.org/frisco-maker-fest (renamed from Maker Faire; Sat Jan 23, 10-4; free to makers and guests; regular registration through Dec 18, late through Jan 8).\n\n2026-12-01: verified against mindstretchingfun.org/frisco-maker-fest: 2027 applications open; Sat Jan 23, 10-4; regular registration through Dec 18, late through Jan 8 if space; no cost to makers; selling allowed (donation encouraged). Expects 10-15 youth and 20-35 adult makers."
   },
   {
     "id": 38,
@@ -658,18 +658,17 @@
     "start": "2027-04-23",
     "end": "2027-04-25",
     "deadline": "2027-01-08",
-    "deadlineEstimated": true,
     "fee": 400,
     "admissionFee": 0,
     "attendance": 75000,
     "juried": true,
     "outdoor": true,
     "tags": ["fine art", "handmade", "free admission", "georgetown square", "juried"],
-    "desc": "Georgetown's flagship festival: three days on the historic square with 100–150+ handmade-only artisans and about 75,000 visitors. $400 for a 10x10; 2027 is set for Apr 23–25, and the deadline shown follows last year's.",
-    "sourceUrl": "https://visit.georgetown.org/events/red_poppy_festival/index.php",
-    "lastVerified": "2026-11-20",
+    "desc": "Georgetown's flagship festival: three days on the historic square, Apr 23–25, with 180+ handmade-only artisans. Juried; $400 for a 10x10 ($800 for a 10x20) plus a $25 application fee. Apply by Jan 8; first-round results by Jan 22.",
+    "sourceUrl": "https://www.eventeny.com/events/vendor/?id=51110",
+    "lastVerified": "2026-12-01",
     "status": "verified",
-    "notes": "Georgetown's flagship annual festival (27th edition in 2026), three days on the historic downtown square with live music and 100-150+ artisan vendors selling handmade-only work. CONFIRMED: 2027 dates are officially set (Apr 23-25). Booth fees confirmed for the most recent cycle: $400 for a 10'x10', $800 for a 10'x20', plus a separate $25 non-refundable application fee. Selection is via photo/portfolio review with a handmade-only certification requirement (not a blind panel jury, but not open walk-on either). The Jan 8, 2027 deadline shown is an estimate extrapolated from the prior cycle's Jan 9, 2026 deadline - the 2027 application window wasn't open yet as of this listing's verification. Admission is confirmed free. Attendance (~75,000 over the weekend) is confirmed via the city's special events coordinator.\n\n2026-11-20: poppy.georgetown.org now redirects to visit.georgetown.org/events/red_poppy_festival ('MARK YOUR CALENDAR FOR APRIL 23-25, 2027!'); sourceUrl updated (old: visit.georgetown.org/business_detail_T27_R857.php). No 2027 artisan application or deadline posted yet, so the Jan 8, 2027 deadline stays an estimate from the 2026 cycle (Jan 9, 2026); the $400 fee is the last cycle's. Status set to verified: dates confirmed by the city."
+    "notes": "Georgetown's flagship annual festival (27th edition in 2026), three days on the historic downtown square with live music and 100-150+ artisan vendors selling handmade-only work. CONFIRMED: 2027 dates are officially set (Apr 23-25). Booth fees confirmed for the most recent cycle: $400 for a 10'x10', $800 for a 10'x20', plus a separate $25 non-refundable application fee. Selection is via photo/portfolio review with a handmade-only certification requirement (not a blind panel jury, but not open walk-on either). The Jan 8, 2027 deadline shown is an estimate extrapolated from the prior cycle's Jan 9, 2026 deadline - the 2027 application window wasn't open yet as of this listing's verification. Admission is confirmed free. Attendance (~75,000 over the weekend) is confirmed via the city's special events coordinator.\n\n2026-11-20: poppy.georgetown.org now redirects to visit.georgetown.org/events/red_poppy_festival ('MARK YOUR CALENDAR FOR APRIL 23-25, 2027!'); sourceUrl updated (old: visit.georgetown.org/business_detail_T27_R857.php). No 2027 artisan application or deadline posted yet, so the Jan 8, 2027 deadline stays an estimate from the 2026 cycle (Jan 9, 2026); the $400 fee is the last cycle's. Status set to verified: dates confirmed by the city.\n\n2026-12-01: 2027 artisan application is published (city's Eventeny form 51110, linked from visit.georgetown.org/events/red_poppy_festival/plan_your_visit/applications.php): deadline Jan 8, 2027, 11 PM CT (no longer an estimate; deadlineEstimated removed, date unchanged); jury, first round notified by Jan 22, second round/waitlist by Feb 5; 10x10 $400, 10x20 $800, $25 non-refundable application fee; handcrafted only; white tents; free festival; 180+ artisan vendors. sourceUrl moved to the application (was visit.georgetown.org/events/red_poppy_festival/index.php). The form contradicts itself on electricity (one line says all spaces have hookups; the electricity policy says none for artisans), so it's left off."
   },
   {
     "id": 42,
@@ -1112,7 +1111,7 @@
   {
     "state": "TX",
     "admissionFee": 20,
-    "lastVerified": "2026-11-09",
+    "lastVerified": "2026-12-01",
     "status": "verified",
     "id": 72,
     "name": "King William Fair",
@@ -1129,7 +1128,7 @@
     "tags": ["fiesta san antonio", "historic district", "jury", "parade", "music"],
     "desc": "A beloved Fiesta tradition in San Antonio's historic King William District, with a parade, five stages and 200 juried artists. 10x15 booths $335 ($445 corner); $40 application due Jan 14.",
     "sourceUrl": "https://www.zapplication.org/event-info.php?ID=14826",
-    "notes": "Added 2026-10-28. 2027 call: app deadline Jan 14, 2027, $40 fee, notification Jan 28, booth purchase by Feb 16, fair Sat Apr 24, 2027 9-5. Booth fee conflict: $335 (10x15, +$200 electricity) vs $445 in another listing; $335 shown. Attendance is an estimate.\n\nVerified 2026-11-09 against ZAPP event 14826 (Sat Apr 24, 2027; deadline Jan 14; notify Jan 28; purchase by Feb 16; standard 10x15 $335, corner $445; $40 app fee; 25,000 visitors; extra wristbands $16 at 20% off => $20 admission)."
+    "notes": "Added 2026-10-28. 2027 call: app deadline Jan 14, 2027, $40 fee, notification Jan 28, booth purchase by Feb 16, fair Sat Apr 24, 2027 9-5. Booth fee conflict: $335 (10x15, +$200 electricity) vs $445 in another listing; $335 shown. Attendance is an estimate.\n\nVerified 2026-11-09 against ZAPP event 14826 (Sat Apr 24, 2027; deadline Jan 14; notify Jan 28; purchase by Feb 16; standard 10x15 $335, corner $445; $40 app fee; 25,000 visitors; extra wristbands $16 at 20% off => $20 admission).\n\n2026-12-01: verified against ZAPP 14826: Sat Apr 24, 2027, 9-5; deadline Jan 14, 2027; notify Jan 28; booth purchase by Feb 16; standard 10x15 $335, corner $445, electricity $200 (limited), insurance $79 optional; $40 application fee; parking permit $30."
   },
   {
     "state": "TX",
@@ -1326,7 +1325,7 @@
   {
     "state": "TX",
     "admissionFee": null,
-    "lastVerified": "2026-10-28",
+    "lastVerified": "2026-12-01",
     "status": "verified",
     "id": 81,
     "name": "IKKiCON",
@@ -1344,12 +1343,12 @@
     "tags": ["anime", "artist alley", "no ai art", "kalahari"],
     "desc": "Central Texas's long-running anime convention, now at the Kalahari Resort in Round Rock. Juried Artist Alley booths start at $200 for a 6x8; AI art is banned.",
     "sourceUrl": "https://www.ikkicon.com/artist-alley-application",
-    "notes": "Added 2026-10-28 from official site: Jan 8-10, 2027, Kalahari Resort. Artist Alley: standard 6x8 $200, corner $225, premium 8x8 $250, premium corner $300. Jury reviewed; no deadline listed. Attendance is an estimate.\n\nVerified 2026-10-28 against ikkicon.com/artist-alley-application (Jan 8-10, 2027, Kalahari; $200-$300; juried; no deadline listed).\n\n2026-11-27: verified against ikkicon.com/artist-alley-application: Jan 8-10, 2027, Kalahari Round Rock; $200 / $225 corner / $250 premium 8x8 / $300 premium corner; jury reviewed; still no deadline or open/closed status shown (the 'Dec 6' note on the page is a badge price increase, not an artist alley deadline)."
+    "notes": "Added 2026-10-28 from official site: Jan 8-10, 2027, Kalahari Resort. Artist Alley: standard 6x8 $200, corner $225, premium 8x8 $250, premium corner $300. Jury reviewed; no deadline listed. Attendance is an estimate.\n\nVerified 2026-10-28 against ikkicon.com/artist-alley-application (Jan 8-10, 2027, Kalahari; $200-$300; juried; no deadline listed).\n\n2026-11-27: verified against ikkicon.com/artist-alley-application: Jan 8-10, 2027, Kalahari Round Rock; $200 / $225 corner / $250 premium 8x8 / $300 premium corner; jury reviewed; still no deadline or open/closed status shown (the 'Dec 6' note on the page is a badge price increase, not an artist alley deadline).\n\n2026-12-01: verified against ikkicon.com/artist-alley-application: Jan 8-10, 2027; $200 / $225 / $250 / $300; jury reviewed; still no deadline and no open/closed status. (The 2026-11-27 check never bumped lastVerified here; that run changed El Paso Comic Con #82 by mistake.)"
   },
   {
     "state": "TX",
     "admissionFee": null,
-    "lastVerified": "2026-11-27",
+    "lastVerified": "2026-10-28",
     "status": "verified",
     "id": 82,
     "name": "El Paso Comic Con",
@@ -1367,7 +1366,7 @@
     "tags": ["comics", "artist alley", "no ai art", "far west texas"],
     "desc": "Pop culture convention at the El Paso Convention Center, with free Friday admission. Juried 10x10 artist booths are $350 (vendor booths $600); original work only, with priority for comic and print artists.",
     "sourceUrl": "https://elpasocomiccon.com/vendor-application/",
-    "notes": "Added 2026-10-28 from official site: Mar 5-7, 2027. Vendor $600 10x10, Artist $350 10x10, Wall $400 8x10; all juried; Texas sales tax permit required; no AI. No deadline stated. Attendance is an estimate.\n\nVerified 2026-10-28 against elpasocomiccon.com + /vendor-application (Mar 5-7, 2027; artist booth $350, vendor $600; juried; no deadline listed)."
+    "notes": "Added 2026-10-28 from official site: Mar 5-7, 2027. Vendor $600 10x10, Artist $350 10x10, Wall $400 8x10; all juried; Texas sales tax permit required; no AI. No deadline stated. Attendance is an estimate.\n\nVerified 2026-10-28 against elpasocomiccon.com + /vendor-application (Mar 5-7, 2027; artist booth $350, vendor $600; juried; no deadline listed).\n\n2026-12-01: lastVerified reset from 2026-11-27 to 2026-10-28: the Nov 27 run bumped it by mistake (meant for IKKiCON #81) without checking this listing."
   },
   {
     "state": "TX",
@@ -1464,7 +1463,7 @@
   {
     "state": "TX",
     "admissionFee": null,
-    "lastVerified": "2026-11-09",
+    "lastVerified": "2026-12-01",
     "status": "verified",
     "id": 87,
     "name": "Artscape at the Dallas Arboretum",
@@ -1474,14 +1473,14 @@
     "start": "2027-04-24",
     "end": "2027-04-25",
     "deadline": "2026-12-31",
-    "fee": null,
+    "fee": 450,
     "attendance": 10000,
     "juried": true,
     "outdoor": true,
     "tags": ["fine art", "fine craft", "garden", "jury"],
-    "desc": "Juried fine art and craft show set among the Dallas Arboretum's spring gardens. $35 application by Dec 31; booth fees are shared on acceptance.",
+    "desc": "Juried fine art and craft show set among the Dallas Arboretum's spring gardens, Apr 24–25, with about 100 artists. Booths start at $450 (corner $500, double $750); $35 application by Dec 31. Artists get free admission and parking.",
     "sourceUrl": "https://www.zapplication.org/event-info.php?ID=14612",
-    "notes": "Added 2026-10-28. 2027 call: $35 fee, deadline Dec 31, 2026 (marked tentative); show Apr 24-25, 2027 per TheCraftMap. 2027 booth fee not published. Admission is garden admission (not confirmed). Attendance is an estimate.\n\nVerified 2026-11-09 against ZAPP event 14612 (Apr 24-25, 2027; deadline Dec 31; notify Jan 30; $35 app fee; booth fee not listed)."
+    "notes": "Added 2026-10-28. 2027 call: $35 fee, deadline Dec 31, 2026 (marked tentative); show Apr 24-25, 2027 per TheCraftMap. 2027 booth fee not published. Admission is garden admission (not confirmed). Attendance is an estimate.\n\nVerified 2026-11-09 against ZAPP event 14612 (Apr 24-25, 2027; deadline Dec 31; notify Jan 30; $35 app fee; booth fee not listed).\n\n2026-12-01: verified against ZAPP 14612: Apr 24-25, 2027 (members' preview Apr 23); application open with 30 days left (Dec 31, 2026); notify Jan 30; contract and booth fee due Feb 26; $35 jury fee. Booth fees are now published, so fee null -> 450: single $450, corner single $500, double $750, corner double $825, endcap double $900; non-refundable. About 250 applications, 100 artists selected."
   },
   {
     "state": "TX",
@@ -1649,7 +1648,7 @@
   {
     "state": "TX",
     "status": "verified",
-    "lastVerified": "2026-11-09",
+    "lastVerified": "2026-12-01",
     "id": 95,
     "name": "South Street Art Festival",
     "org": "South Street Art Festival",
@@ -1664,14 +1663,14 @@
     "juried": true,
     "outdoor": true,
     "tags": ["fine art", "jury", "downtown arlington", "emerging artist", "dfw"],
-    "desc": "Three-day outdoor fine art festival in Downtown Arlington's cultural district, now in its 13th year. 10x10 booths $325 (10x20 $650) with an emerging-artist program; $25 application by Dec 31.",
+    "desc": "Three-day outdoor fine art festival in Downtown Arlington's cultural district, now in its 13th year. 10x10 booths $325 (10x20 $650); accepted emerging artists pay $150. $25 application by Dec 31.",
     "sourceUrl": "https://www.zapplication.org/event-info.php?ID=14974",
-    "notes": "Added 2026-11-09; verified against ZAPP event 14974: Apr 9-11, 2027, 300-600 E. South St.; deadline Dec 31, 2026; notify Jan 9; purchase by Feb 20; 10x10 $325, 10x20 $650, corner +$100; $25 app fee. Attendance is an estimate."
+    "notes": "Added 2026-11-09; verified against ZAPP event 14974: Apr 9-11, 2027, 300-600 E. South St.; deadline Dec 31, 2026; notify Jan 9; purchase by Feb 20; 10x10 $325, 10x20 $650, corner +$100; $25 app fee. Attendance is an estimate.\n\n2026-12-01: verified against ZAPP 14974: Apr 9-11, 2027; deadline Dec 31, 2026, midnight CST (the page calls it a Wednesday; it's a Thursday); 10x10 $325, 10x20 $650, corner +$100; emerging artist booth $150 (limited eligibility, so fee stays 325); $25 application fee. Corrected dates: notification Jan 8 (our note said Jan 9) and payment due Jan 22 (our note said Feb 20)."
   },
   {
     "state": "TX",
     "status": "verified",
-    "lastVerified": "2026-11-09",
+    "lastVerified": "2026-12-01",
     "id": 96,
     "name": "McKinney Arts in Bloom",
     "org": "McKinney Main Street",
@@ -1688,7 +1687,7 @@
     "tags": ["fine art", "jury", "historic downtown", "free admission", "dfw"],
     "desc": "Juried spring art festival with 100+ artists on the tree-lined streets around McKinney's historic courthouse square. Booths $395 with free basic electricity; $25 application by Jan 22.",
     "sourceUrl": "https://www.zapplication.org/event-info.php?ID=14635",
-    "notes": "Added 2026-11-09; verified against ZAPP event 14635: Apr 9-11, 2027, Downtown McKinney; deadline Jan 22, 2027; jury Jan 25-Feb 15; notify Feb 22; single $395, corner $550, double $875; tent rental $350; free admission and parking. Attendance is an estimate."
+    "notes": "Added 2026-11-09; verified against ZAPP event 14635: Apr 9-11, 2027, Downtown McKinney; deadline Jan 22, 2027; jury Jan 25-Feb 15; notify Feb 22; single $395, corner $550, double $875; tent rental $350; free admission and parking. Attendance is an estimate.\n\n2026-12-01: verified against ZAPP 14635: Apr 9-11, 2027; deadline Fri Jan 22, 2027; jury Jan 25-Feb 15; single $395, corner $550, double $875; basic electricity included; $25 application fee."
   },
   {
     "state": "TX",
@@ -2138,5 +2137,95 @@
     "lastVerified": "2026-11-27",
     "status": "verified",
     "notes": "Added 2026-11-27 from the organizer's (PlugHub Market) Eventeny event page and its vendor application (eventeny.com/events/vendor/?id=51054): recurring monthly night market; December edition Dec 11, 2026, 7-11 PM, 508 West Ave, Austin 78701. Vendor Application | 2026 open with series deadline Dec 31, 2026 (after the Dec 11 date), so treated as open until full: rollingDeadline. Fees: Table Space 6x6 $75 (no tent), 10x10 Booth $100 (white tent required, no electricity), both non-refundable, card charged on acceptance; applications reviewed, waitlist possible ('curated', treated as non-juried). 10x10 tent requirement suggests an outdoor lot, so outdoor is approximate. Public admission not stated. Note: the Aug, Sep and Oct 2026 editions are marked CANCELED on the event page (Jul 10 and Nov 13 ran). Vendor mix includes boutique/vintage alongside makers and artists. Attendance is an estimate."
+  },
+  {
+    "id": 114,
+    "name": "Yellow Rose Fiber on the Coast",
+    "org": "Yellow Rose Fiber Producers",
+    "city": "Port Aransas",
+    "state": "TX",
+    "type": "Craft fair",
+    "start": "2027-02-05",
+    "end": "2027-02-06",
+    "deadline": "2027-02-05",
+    "rollingDeadline": true,
+    "fee": 200,
+    "admissionFee": 0,
+    "attendance": 500,
+    "juried": false,
+    "outdoor": false,
+    "tags": ["fiber arts", "yarn", "handmade", "indoor", "free admission", "gulf coast"],
+    "desc": "Two-day indoor fiber arts show at the Port Royal Ocean Resort, Feb 5–6, for yarn, fiber and fiber-related crafts. 10x10 booths $200 with tables, chairs and power, assigned in the order paid registrations arrive. No resale goods.",
+    "sourceUrl": "https://yellowrosefiberfiesta.com/yellow-rose-on-the-coast/",
+    "lastVerified": "2026-12-01",
+    "status": "verified",
+    "notes": "Added 2026-12-01 from the organizer's site (event page, 2027 vendor sign-up and 2027 vendor policy): Feb 5-6, 2027, 10-5 both days, Port Royal Ocean Resort & Conference Center, 6317 TX-361, Port Aransas; free admission. 10x10 $200, 10x20 $390, 10x30 $590, single corner +$10; every vendor also gives one $25 gift certificate. No deadline: booths assigned in order of paid registration, late applications accepted while space lasts, so rollingDeadline. No mass-produced or resale goods; commercial items allowed if fiber-related. Refund rules: 100% to 60 days out, 50% to 45 days, none within 30 (less $25). Attendance is an estimate."
+  },
+  {
+    "id": 115,
+    "name": "Yellow Rose Fiber Fiesta",
+    "org": "Yellow Rose Fiber Producers",
+    "city": "Seguin",
+    "state": "TX",
+    "type": "Craft fair",
+    "start": "2027-04-23",
+    "end": "2027-04-24",
+    "deadline": "2027-04-15",
+    "fee": 200,
+    "admissionFee": 0,
+    "attendance": 1500,
+    "juried": false,
+    "outdoor": false,
+    "tags": ["fiber arts", "yarn", "handmade", "indoor", "free admission"],
+    "desc": "Two-day indoor fiber arts show at the Seguin Coliseum, Apr 23–24, for yarn, fiber and fiber-related crafts. 10x10 booths $200 with tables, chairs and power, assigned in the order paid registrations arrive. Register by Apr 15.",
+    "sourceUrl": "https://yellowrosefiberfiesta.com/yellow-rose-fiber-fiesta/",
+    "lastVerified": "2026-12-01",
+    "status": "verified",
+    "notes": "Added 2026-12-01 from the organizer's site (event page, 2027 vendor sign-up and vendor policy): Fri Apr 23 11-5 and Sat Apr 24 9:30-4:30, 2027, Coliseum at the Seguin Events Complex, 950 S Austin St; free admission. The sign-up page is titled 2027 but prints 2026 under the same days; the event page and weekdays confirm 2027. 10x10 $200, 10x20 $390, 10x30 $590; every vendor also gives one $25 gift certificate. Deadline from the standing vendor policy: fees and forms due April 15 (no year printed), booths assigned in order received, late applications taken while space lasts. No mass-produced or resale goods; commercial items allowed if fiber-related. Attendance is an estimate."
+  },
+  {
+    "id": 116,
+    "name": "Brazos Valley Fiber Festival",
+    "org": "Brazos Valley Fiber Arts",
+    "city": "Bryan",
+    "state": "TX",
+    "type": "Craft fair",
+    "start": "2027-03-12",
+    "end": "2027-03-14",
+    "deadline": "2026-10-31",
+    "fee": 225,
+    "admissionFee": null,
+    "attendance": 2000,
+    "juried": false,
+    "outdoor": false,
+    "tags": ["fiber arts", "yarn", "handmade", "indoor", "nonprofit", "waitlist"],
+    "desc": "Nonprofit-run fiber arts festival at the Brazos Center, Mar 12–14. The main vendor call has closed, but the waitlist is open until every space is filled. Booths from $225; applications are reviewed, and accepted vendors pay within seven days.",
+    "sourceUrl": "https://bvfiberfest.com/vendors/",
+    "lastVerified": "2026-12-01",
+    "status": "verified",
+    "notes": "Added 2026-12-01 from bvfiberfest.com/vendors/ and the linked vendor application form: Mar 12-14, 2027 (setup Mar 11), Brazos Center, 3232 Briarcrest Dr, Bryan. Applications were due Oct 31, 2026 and are closed; the page takes waitlist applications until all vendor spaces are filled, contacted in order of application and by space/booth size. The deadline shown is the published Oct 31 (not rolling), because the regular call is closed. Commercial booths begin at $225; nonprofit info booth $50 / selling booth $100. Applications are reviewed before acceptance, no jury mentioned (treated as non-juried). Full fee list, admission and number of spaces not published on the pages read. Cancellations 50% until Feb 12. Attendance is an estimate. Also called Brazos Valley Fiber Fest."
+  },
+  {
+    "id": 117,
+    "name": "Piney Woods Fiber Fest",
+    "org": "Piney Woods Fiber Fest",
+    "city": "Canton",
+    "state": "TX",
+    "type": "Craft fair",
+    "start": "2027-03-05",
+    "end": "2027-03-06",
+    "deadline": "2027-03-05",
+    "rollingDeadline": true,
+    "fee": 200,
+    "admissionFee": 0,
+    "attendance": 1500,
+    "juried": false,
+    "outdoor": false,
+    "tags": ["fiber arts", "yarn", "handmade", "indoor", "free admission", "east texas"],
+    "desc": "Fiber arts market and classes at the Canton Civic Center, Mar 5–6, for yarn, weaving, quilting and handmade goods. The first deadline was Sept 6; later applications are reviewed as space allows or waitlisted. 10x10 booths $200.",
+    "sourceUrl": "https://www.pineywoodsfiberfest.com/pages/vendor-rules-and-requirements",
+    "lastVerified": "2026-12-01",
+    "status": "verified",
+    "notes": "Added 2026-12-01 from pineywoodsfiberfest.com (home, vendors, vendor rules, FAQ): Mar 5-6, 2027, Fri 9-5 and Sat 9-4, Canton Civic Center, 800 Flea Market Rd; no admission charge. Vendors page still says 2027 applications are open. Rules: applications due Sep 6, 2026; later ones reviewed on space available or waitlisted, so rollingDeadline. 10x10 $200, 10x20 $350, 10x30 $550, 10x40 $700, double endcap $400, quad endcap $750, corner +$25, fiber truck $300; one $25 door prize certificate required. Contracts and fees were due Nov 6, 2026 for the first round; cancellation deadline Jan 1, 2027; Texas sales tax permit due Jan 8, 2027. Applications approved by the organizer for a curated mix, no jury mentioned (treated as non-juried). The Google application form needs a sign-in, so it was not read. Attendance is an estimate."
   }
 ]
