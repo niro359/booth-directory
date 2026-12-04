@@ -217,7 +217,7 @@
     "sourceUrl": "https://animematsuri.com/artist-alley/",
     "lastVerified": "2026-08-05",
     "status": "verified",
-    "notes": "Anime and Japanese culture convention with a large artist alley and separate dealer hall. Table assignment by registration order. Corrected from a stale March placeholder — Anime Matsuri actually runs in July; the 2026 edition (Jul 23-26) is confirmed and uncancelled, and 2027 is set for Jul 22-25 (per Eventbrite, though organizers note dates may shift). Applications open Sept 8 with price tiers increasing Dec 1/Mar 1/Apr 1/Jun 1 - exact table price not published outside the application form, so the $380 figure and Dec 1 \"deadline\" (first price-increase date) are best-effort estimates. Public admission tiers are $65 Fri/$70 Sat/$45 Sun from the official badge page, but tied to the just-completed 2026 dates and carried as reference pricing since 2027 isn't priced yet.\n\n2026-11-20: checked animematsuri.com/artist-alley: page still shows the 2026 schedule (apps live Sept 8; price increases Dec 1/Mar 1/Apr 1/Jun 1; AM2026 Jul 23-26). Nothing posted for 2027 yet; lastVerified not bumped. Dec 1 is a price tier, not a close (see NEEDS-LINH).\n2026-11-24: animematsuri.com/artist-alley still shows the AM2026 schedule (Jul 23-26, 2026; apps live Sept 8; price increases Dec 1/Mar 1/Apr 1/Jun 1); no 2027 page or close date. lastVerified not bumped; still a price tier, not a deadline.\n\n2026-12-01: animematsuri.com/artist-alley still shows only the AM2026 schedule (Jul 23-26, 2026; price increases Dec 1/Mar 1/Apr 1/Jun 1); no 2027 page, price or close date. lastVerified not bumped. From tomorrow the Dec 1 price tier is a past date (see NEEDS-LINH)."
+    "notes": "Anime and Japanese culture convention with a large artist alley and separate dealer hall. Table assignment by registration order. Corrected from a stale March placeholder — Anime Matsuri actually runs in July; the 2026 edition (Jul 23-26) is confirmed and uncancelled, and 2027 is set for Jul 22-25 (per Eventbrite, though organizers note dates may shift). Applications open Sept 8 with price tiers increasing Dec 1/Mar 1/Apr 1/Jun 1 - exact table price not published outside the application form, so the $380 figure and Dec 1 \"deadline\" (first price-increase date) are best-effort estimates. Public admission tiers are $65 Fri/$70 Sat/$45 Sun from the official badge page, but tied to the just-completed 2026 dates and carried as reference pricing since 2027 isn't priced yet.\n\n2026-11-20: checked animematsuri.com/artist-alley: page still shows the 2026 schedule (apps live Sept 8; price increases Dec 1/Mar 1/Apr 1/Jun 1; AM2026 Jul 23-26). Nothing posted for 2027 yet; lastVerified not bumped. Dec 1 is a price tier, not a close (see NEEDS-LINH).\n2026-11-24: animematsuri.com/artist-alley still shows the AM2026 schedule (Jul 23-26, 2026; apps live Sept 8; price increases Dec 1/Mar 1/Apr 1/Jun 1); no 2027 page or close date. lastVerified not bumped; still a price tier, not a deadline.\n\n2026-12-01: animematsuri.com/artist-alley still shows only the AM2026 schedule (Jul 23-26, 2026; price increases Dec 1/Mar 1/Apr 1/Jun 1); no 2027 page, price or close date. lastVerified not bumped. From tomorrow the Dec 1 price tier is a past date (see NEEDS-LINH).\n\n2026-12-04: animematsuri.com/artist-alley still shows only the AM2026 schedule (Jul 23-26, 2026; price increases Dec 1/Mar 1/Apr 1/Jun 1); no 2027 page. lastVerified not bumped; rolling-or-not decision still with Linh."
   },
   {
     "id": 11,
@@ -271,20 +271,21 @@
     "city": "Todd Mission",
     "state": "TX",
     "type": "Standing market",
-    "start": "2026-10-10",
-    "end": "2026-11-29",
-    "deadline": "2026-09-15",
+    "start": "2027-10-09",
+    "end": "2027-11-28",
+    "deadline": "2027-10-09",
+    "rollingDeadline": true,
     "fee": null,
     "admissionFee": null,
     "attendance": 500000,
     "juried": true,
     "outdoor": true,
     "tags": ["seasonal", "themed", "period appropriate"],
-    "desc": "Texas's largest Renaissance festival, running eight themed weekends Oct 10–Nov 29 plus Thanksgiving Friday. Shops must be period-appropriate; new-vendor applications ($50 fee) are accepted on a rolling basis.",
+    "desc": "Texas's largest Renaissance festival, running eight themed weekends Oct 9–Nov 28, 2027 plus Thanksgiving Friday. Shops must be period-appropriate; new-vendor applications ($50 fee) are accepted on a rolling basis.",
     "sourceUrl": "https://www.texrenfest.com/",
-    "lastVerified": "2026-11-24",
+    "lastVerified": "2026-12-04",
     "status": "needs-review",
-    "notes": "Eight-weekend seasonal festival requiring period-appropriate merchandise and shop presentation. Multi-season vendors get renewal priority. Corrected start date: the official site confirms the 2026 season runs Oct 10-Nov 29 plus Thanksgiving Friday (the previously listed Oct 3 start was wrong — Oct 3 isn't part of the season). Confirmed: the vendor application itself carries a $50 non-refundable fee. The $1,400 figure here is presumed to be the actual shop/booth lease, but I could not confirm that number from the source PDF (binary-encoded, didn't extract cleanly) — needs a second look. No official application deadline is published — the site currently states it's still accepting new-vendor applications on a rolling basis, so the date shown is an estimated planning buffer, not a hard cutoff. Public admission is NOT free and has no single flat price — the official site confirms dynamic per-weekend pricing from roughly $16-27 (early/off-peak weekends like Oktoberfest) up to $28-46+ (peak weekends like Pirate Adventure, Halloween, Highland Fling), advance vs. gate. The $28 stored here is a typical non-peak gate-day figure, not an official constant.\n2026-11-24: checked texrenfest.com: 2026 season 'Weekends, October 10th through November 29th and Thanksgiving Friday' confirmed. Vendor page (texrenfest.com/p/join-us/for-our-vendors) still says applications are being accepted for the 2026 season; contracts cover all 8 weekends; fees due ~30 days after acceptance; no deadline or fee on the HTML pages (application PDF not read). No 2027 dates yet. Stays needs-review until the 2027 season and fee are published; roll forward after Nov 29."
+    "notes": "Eight-weekend seasonal festival requiring period-appropriate merchandise and shop presentation. Multi-season vendors get renewal priority. Corrected start date: the official site confirms the 2026 season runs Oct 10-Nov 29 plus Thanksgiving Friday (the previously listed Oct 3 start was wrong — Oct 3 isn't part of the season). Confirmed: the vendor application itself carries a $50 non-refundable fee. The $1,400 figure here is presumed to be the actual shop/booth lease, but I could not confirm that number from the source PDF (binary-encoded, didn't extract cleanly) — needs a second look. No official application deadline is published — the site currently states it's still accepting new-vendor applications on a rolling basis, so the date shown is an estimated planning buffer, not a hard cutoff. Public admission is NOT free and has no single flat price — the official site confirms dynamic per-weekend pricing from roughly $16-27 (early/off-peak weekends like Oktoberfest) up to $28-46+ (peak weekends like Pirate Adventure, Halloween, Highland Fling), advance vs. gate. The $28 stored here is a typical non-peak gate-day figure, not an official constant.\n2026-11-24: checked texrenfest.com: 2026 season 'Weekends, October 10th through November 29th and Thanksgiving Friday' confirmed. Vendor page (texrenfest.com/p/join-us/for-our-vendors) still says applications are being accepted for the 2026 season; contracts cover all 8 weekends; fees due ~30 days after acceptance; no deadline or fee on the HTML pages (application PDF not read). No 2027 dates yet. Stays needs-review until the 2027 season and fee are published; roll forward after Nov 29.\n\n2026-12-04: rolled forward to 2027 per texrenfest.com ('2027 Dates: Weekends, October 9th through November 28th and Thanksgiving Friday'; footer 'Oct. 9 - Nov. 28, 2027'). Old dates Oct 10-Nov 29, 2026, old deadline 2026-09-15 (an unflagged planning estimate). The vendor page still says applications are being accepted for the 2026 season with no deadline, so the deadline is now rolling (rollingDeadline true, deadline = start as placeholder). Stays needs-review: 2027 vendor terms and shop fee not published."
   },
   {
     "id": 16,
@@ -464,7 +465,7 @@
     "state": "TX",
     "type": "Art fair",
     "start": "2027-05-14",
-    "end": "2027-05-17",
+    "end": "2027-05-16",
     "deadline": "2027-02-08",
     "deadlineEstimated": true,
     "fee": null,
@@ -473,11 +474,11 @@
     "juried": true,
     "outdoor": false,
     "tags": ["fine art", "fine craft", "permian basin", "jury awards", "indoor"],
-    "desc": "The Permian Basin's long-running indoor fine art and fine craft show at the Bush Convention Center, with cash jury awards. 2027 runs May 14–17; the booth fee isn't published and the deadline shown follows last year's Feb 8 close.",
+    "desc": "The Permian Basin's long-running indoor fine art and fine craft show at the Bush Convention Center, with cash jury awards. 2027 runs May 14–16; the booth fee isn't published and the deadline shown follows last year's Feb 8 close.",
     "sourceUrl": "https://www.acmidland.org/celebration-of-the-arts",
-    "lastVerified": "2026-11-20",
+    "lastVerified": "2026-12-04",
     "status": "verified",
-    "notes": "Self-described cornerstone fine art & fine craft event of the Permian Basin, now in its 42nd+ year, held fully indoors (rain-or-shine, air-conditioned) at the Bush Convention Center with 40+ regional/out-of-state artists across painting, fiber, photography, jewelry, wood, and glass, plus cash jury awards. The just-completed 43rd edition's booth fee was never published beyond a $25 non-refundable ZAPPlication application fee — the $450 shown is a rough estimate based on comparably-sized indoor Texas art fairs, not an organizer-confirmed price. 2027 show dates aren't announced yet (next cycle typically opens in December); the May 14-16 window shown is an estimated placeholder following the fair's usual mid-May slot. Saturday/Sunday admission is confirmed free (a separate ticketed Friday preview party is $80-85, not general admission). Attendance is unconfirmed — no official total is published; 5,000 is a conservative estimate for a regional indoor fair of this size.\n\n2026-10-28: acmidland.org: 'Save the next date! May 14-17, 2027'; free festival admission; deadline and booth fee not posted.\n\n2026-11-20: acmidland.org/celebration-of-the-arts still says 'SAVE THE NEXT DATE! may 14-17, 2027'. The 2026 ZAPP call (via EntryThingy listing 'Celebration of the Arts 2026') closed Feb 8, 2026, so the estimated deadline moved from 2026-12-15 (no source) to 2027-02-08 (last year's date); still deadlineEstimated. 2026 call: $25 app fee, up to 2 applications, 4 images, accepted artists donate a $100+ piece to the silent auction; prizes $2,000/$1,500/$1,000/$500. Booth fee still unpublished (fee null). Status set to verified: dates confirmed by organizer; deadline remains an estimate."
+    "notes": "Self-described cornerstone fine art & fine craft event of the Permian Basin, now in its 42nd+ year, held fully indoors (rain-or-shine, air-conditioned) at the Bush Convention Center with 40+ regional/out-of-state artists across painting, fiber, photography, jewelry, wood, and glass, plus cash jury awards. The just-completed 43rd edition's booth fee was never published beyond a $25 non-refundable ZAPPlication application fee — the $450 shown is a rough estimate based on comparably-sized indoor Texas art fairs, not an organizer-confirmed price. 2027 show dates aren't announced yet (next cycle typically opens in December); the May 14-16 window shown is an estimated placeholder following the fair's usual mid-May slot. Saturday/Sunday admission is confirmed free (a separate ticketed Friday preview party is $80-85, not general admission). Attendance is unconfirmed — no official total is published; 5,000 is a conservative estimate for a regional indoor fair of this size.\n\n2026-10-28: acmidland.org: 'Save the next date! May 14-17, 2027'; free festival admission; deadline and booth fee not posted.\n\n2026-11-20: acmidland.org/celebration-of-the-arts still says 'SAVE THE NEXT DATE! may 14-17, 2027'. The 2026 ZAPP call (via EntryThingy listing 'Celebration of the Arts 2026') closed Feb 8, 2026, so the estimated deadline moved from 2026-12-15 (no source) to 2027-02-08 (last year's date); still deadlineEstimated. 2026 call: $25 app fee, up to 2 applications, 4 images, accepted artists donate a $100+ piece to the silent auction; prizes $2,000/$1,500/$1,000/$500. Booth fee still unpublished (fee null). Status set to verified: dates confirmed by organizer; deadline remains an estimate.\n\n2026-12-04: acmidland.org/celebration-of-the-arts header now reads 'zapplication.com to apply! May 14 - 16, 2027' (was 'May 14-17, 2027' on Nov 20), so end changed from 2027-05-17 to 2027-05-16 (May 14 is a Friday; in 2026 Friday was the ticketed Premier Party and Sat-Sun the free festival). The 2027 ZAPP call itself was not found (search and ZAPP pages only show past years), so deadline stays the estimated Feb 8 and fee stays null."
   },
   {
     "id": 31,
@@ -495,12 +496,12 @@
     "juried": true,
     "outdoor": false,
     "tags": ["gulf coast", "handmade only", "indoor", "ticketed admission"],
-    "desc": "Juried, handmade-only indoor craft show at the Moody Gardens Convention Center, sharing a ticket with the Corvette/Chevy Expo. 10x10 booths $125 ($155 corner); only some categories are still accepting applications.",
+    "desc": "Juried, handmade-only indoor craft show at the Moody Gardens Convention Center, sharing a ticket with the Corvette/Chevy Expo. Final 10x10 inline booths are $125 (corners sold out), and many categories are closed, so check the open list before applying.",
     "sourceUrl": "https://galvestoncraftshow.com/galveston-craft-show-vendor-information/",
-    "lastVerified": "2026-10-28",
+    "lastVerified": "2026-12-04",
     "status": "verified",
     "rollingDeadline": true,
-    "notes": "Juried, handmade-only indoor craft show relocating for 2027 to the Moody Gardens Hotel and Convention Center (\"The Founding Year at Moody Gardens\"), still run alongside the Corvette/Chevy Expo on one shared ticket. Pricing changed with the venue move: a standard 10x10 booth is now $125 (corner booths, limited availability, are $155) — no longer bundled with admission passes as in prior years at the old Convention Center venue. Vendor applications open Aug 1, 2026 and are juried (curated for product quality/category balance); no fixed application deadline is published, so the date shown here is an estimated planning buffer, not an official cutoff. Public admission is $18 one-day advance / $20 at door, $30-35 for a weekend pass; free for kids 12 and under. Attendance is an estimate carried from the prior venue — unconfirmed for the new location.\n\n2026-10-28: estimated Jan 15 deadline replaced with rolling (organizer publishes no fixed cutoff).\n\nVerified 2026-10-28 against galvestoncraftshow.com + vendor-information (Feb 27-28, 2027, Moody Gardens; $125/$155; no fixed deadline, select categories open; admission $18/$20/$30/$35)."
+    "notes": "Juried, handmade-only indoor craft show relocating for 2027 to the Moody Gardens Hotel and Convention Center (\"The Founding Year at Moody Gardens\"), still run alongside the Corvette/Chevy Expo on one shared ticket. Pricing changed with the venue move: a standard 10x10 booth is now $125 (corner booths, limited availability, are $155) — no longer bundled with admission passes as in prior years at the old Convention Center venue. Vendor applications open Aug 1, 2026 and are juried (curated for product quality/category balance); no fixed application deadline is published, so the date shown here is an estimated planning buffer, not an official cutoff. Public admission is $18 one-day advance / $20 at door, $30-35 for a weekend pass; free for kids 12 and under. Attendance is an estimate carried from the prior venue — unconfirmed for the new location.\n\n2026-10-28: estimated Jan 15 deadline replaced with rolling (organizer publishes no fixed cutoff).\n\nVerified 2026-10-28 against galvestoncraftshow.com + vendor-information (Feb 27-28, 2027, Moody Gardens; $125/$155; no fixed deadline, select categories open; admission $18/$20/$30/$35).\n\n2026-12-04: verified on galvestoncraftshow.com vendor information: Feb 27-28, 2027 (setup Feb 26); 'Now Accepting Final Group 5 Applications (Limited Spaces Left)', over 75% of the 88 booths booked; inline 10x10 $125, corner $155 SOLD OUT; closed categories include jewelry, crochet/knit plushies, fine art/prints, glass, coastal decor, soap, books, tumblers, candles, wreaths, baked goods; actively recruiting metalwork and heritage crafts. Still no fixed deadline (stays rolling). Desc updated."
   },
   {
     "id": 32,
@@ -1062,7 +1063,7 @@
     "sourceUrl": "https://www.avalonfaire.com/",
     "lastVerified": "2026-08-13",
     "status": "needs-review",
-    "notes": "Multi-weekend medieval/Renaissance-Pirate festival in Kilgore, with jousting, four stages of entertainment, and 'Shoppes and Provisions' vendors selling handcrafted leather goods, jewelry, and art. CONFIRMED 2026 dates were weekends April 4-26, 2026 - already past as of this listing's verification, so the Apr 3-25, 2027 dates shown here are estimated by extrapolating the event's consistent early-to-late-April multi-weekend pattern, not yet officially announced. Vendor applications go through a Google Form review process (not open walk-on), so treated as juried/curated. Independent coverage (Yahoo Lifestyle, tourism sites) consistently praises vendor quality and describes it as 'award-winning' - no negative sentiment found. CONFIRMED: attendance is organizer-reported as 10,000 for the most recent run, per FestivalNet (corrected from an earlier 5,000 comparable-event estimate). UNVERIFIED: exact vendor booth fee isn't published (application-only, no dollar figure) - the $150 shown is an estimate based on comparable regional Renaissance-style fairs, not confirmed. General admission was tiered $8-$300 for the 2026 run per an aggregator (likely a kids/single-day rate up to an all-access VIP package) - $20 shown as a representative single-day estimate, not a confirmed base price. The application deadline remains a rough planning-buffer estimate, not an official figure. Fills the entirely-uncovered Kilgore/East Texas gap with a distinctive niche event type - only the second Renaissance-style festival in this directory alongside Texas Renaissance Festival.\n\n2026-11-20: checked avalonfaire.com: home page still shows April 4-26, 2026; no 2027 dates or vendor terms yet. Left as is."
+    "notes": "Multi-weekend medieval/Renaissance-Pirate festival in Kilgore, with jousting, four stages of entertainment, and 'Shoppes and Provisions' vendors selling handcrafted leather goods, jewelry, and art. CONFIRMED 2026 dates were weekends April 4-26, 2026 - already past as of this listing's verification, so the Apr 3-25, 2027 dates shown here are estimated by extrapolating the event's consistent early-to-late-April multi-weekend pattern, not yet officially announced. Vendor applications go through a Google Form review process (not open walk-on), so treated as juried/curated. Independent coverage (Yahoo Lifestyle, tourism sites) consistently praises vendor quality and describes it as 'award-winning' - no negative sentiment found. CONFIRMED: attendance is organizer-reported as 10,000 for the most recent run, per FestivalNet (corrected from an earlier 5,000 comparable-event estimate). UNVERIFIED: exact vendor booth fee isn't published (application-only, no dollar figure) - the $150 shown is an estimate based on comparable regional Renaissance-style fairs, not confirmed. General admission was tiered $8-$300 for the 2026 run per an aggregator (likely a kids/single-day rate up to an all-access VIP package) - $20 shown as a representative single-day estimate, not a confirmed base price. The application deadline remains a rough planning-buffer estimate, not an official figure. Fills the entirely-uncovered Kilgore/East Texas gap with a distinctive niche event type - only the second Renaissance-style festival in this directory alongside Texas Renaissance Festival.\n\n2026-11-20: checked avalonfaire.com: home page still shows April 4-26, 2026; no 2027 dates or vendor terms yet. Left as is.\n\n2026-12-04: avalonfaire.com home still shows 'Weekends April 4 - 26, 2026'; /vendors has an 'Apply Here!' Google Form (needs sign-in, not read). No 2027 dates or vendor deadline published. Left as is; lastVerified not bumped."
   },
   {
     "state": "TX",
@@ -1178,7 +1179,7 @@
   {
     "state": "TX",
     "admissionFee": null,
-    "lastVerified": "2026-10-28",
+    "lastVerified": "2026-12-04",
     "status": "verified",
     "id": 75,
     "name": "Big Texas Terror",
@@ -1195,7 +1196,7 @@
     "tags": ["horror", "artist alley", "oddities", "genre art"],
     "desc": "Horror-themed convention at San Antonio's Henry B. Gonzalez Convention Center, a natural fit for dark art and genre prints. Artist booths are $300 (table and two chairs); work must be your own.",
     "sourceUrl": "https://www.eventeny.com/events/big-texas-terror-2027-28814/",
-    "notes": "Added 2026-10-28 from organizer's Eventeny artist application: Mar 12-14, 2027, deadline Mar 11, 2027, $300-$350. Attendance is an estimate.\n\nVerified 2026-10-28 against eventeny.com Big Texas Terror 2027 + artist application (Mar 12-14, 2027, Henry B. Gonzalez Convention Center; artist booth $300, deadline Mar 11)."
+    "notes": "Added 2026-10-28 from organizer's Eventeny artist application: Mar 12-14, 2027, deadline Mar 11, 2027, $300-$350. Attendance is an estimate.\n\nVerified 2026-10-28 against eventeny.com Big Texas Terror 2027 + artist application (Mar 12-14, 2027, Henry B. Gonzalez Convention Center; artist booth $300, deadline Mar 11).\n\n2026-12-04: verified on the organizer's Eventeny page: Big Texas Terror 2027, Mar 12-14, 2027, 900 E. Market St (Henry B. Gonzalez Convention Center); Artist Application deadline Mar 11, 2027, Vendor Application Mar 12. The $300 artist booth is from the Oct 28 read of the application; the event page doesn't show prices."
   },
   {
     "state": "TX",
@@ -1348,7 +1349,7 @@
   {
     "state": "TX",
     "admissionFee": null,
-    "lastVerified": "2026-10-28",
+    "lastVerified": "2026-12-04",
     "status": "verified",
     "id": 82,
     "name": "El Paso Comic Con",
@@ -1364,9 +1365,9 @@
     "juried": true,
     "outdoor": false,
     "tags": ["comics", "artist alley", "no ai art", "far west texas"],
-    "desc": "Pop culture convention at the El Paso Convention Center, with free Friday admission. Juried 10x10 artist booths are $350 (vendor booths $600); original work only, with priority for comic and print artists.",
+    "desc": "Pop culture convention at the El Paso Convention Center, with free Friday admission. Booths are sold out for 2027; juried applications now join a waitlist, offered in order received. Artist booths $350 (vendor $600); original work only.",
     "sourceUrl": "https://elpasocomiccon.com/vendor-application/",
-    "notes": "Added 2026-10-28 from official site: Mar 5-7, 2027. Vendor $600 10x10, Artist $350 10x10, Wall $400 8x10; all juried; Texas sales tax permit required; no AI. No deadline stated. Attendance is an estimate.\n\nVerified 2026-10-28 against elpasocomiccon.com + /vendor-application (Mar 5-7, 2027; artist booth $350, vendor $600; juried; no deadline listed).\n\n2026-12-01: lastVerified reset from 2026-11-27 to 2026-10-28: the Nov 27 run bumped it by mistake (meant for IKKiCON #81) without checking this listing."
+    "notes": "Added 2026-10-28 from official site: Mar 5-7, 2027. Vendor $600 10x10, Artist $350 10x10, Wall $400 8x10; all juried; Texas sales tax permit required; no AI. No deadline stated. Attendance is an estimate.\n\nVerified 2026-10-28 against elpasocomiccon.com + /vendor-application (Mar 5-7, 2027; artist booth $350, vendor $600; juried; no deadline listed).\n\n2026-12-01: lastVerified reset from 2026-11-27 to 2026-10-28: the Nov 27 run bumped it by mistake (meant for IKKiCON #81) without checking this listing.\n\n2026-12-04: elpasocomiccon.com/vendor-application now says '2027 Exhibitor Update: Booths Are Currently Sold Out. Applications are still being accepted for the waitlist', offered in application order; all juried; Vendor $600, Artist $350 10x10 unchanged; payment via Tixr link only if a space opens. Desc updated to say waitlist. Still rolling (no deadline); see NEEDS-LINH on how waitlist-only shows should display."
   },
   {
     "state": "TX",
@@ -1530,7 +1531,7 @@
   {
     "state": "TX",
     "admissionFee": null,
-    "lastVerified": "2026-10-28",
+    "lastVerified": "2026-12-04",
     "status": "verified",
     "id": 90,
     "name": "Permian Basin Comic Con",
@@ -1545,9 +1546,9 @@
     "juried": false,
     "outdoor": false,
     "tags": ["comics", "anime", "creator booth", "permian basin"],
-    "desc": "The Permian Basin's comics, anime and gaming convention at Midland's Horseshoe Arena, now in its tenth year. Creator booth applications close Feb 10; pricing is shown in the application.",
+    "desc": "The Permian Basin's comics, anime and gaming convention at Midland's Horseshoe Arena, celebrating 12 years in 2027. Creator booth applications close Feb 10; pricing is shown in the application.",
     "sourceUrl": "https://www.eventeny.com/events/permian-basin-comic-con-x-2027-28987",
-    "notes": "Added 2026-10-28 from organizer's Eventeny page: PBCC X, Mar 12-14, 2027, 2514 Arena Trl, Midland. Creator Booth deadline Feb 10, 2027; Exhibitor Booth Mar 11, 2027. Prices not shown on the event page. Attendance is an estimate.\n\nVerified 2026-10-28 against eventeny.com PBCC X 2027 (organizer page; Mar 12-14, 2027, Midland; creator booth deadline Feb 10)."
+    "notes": "Added 2026-10-28 from organizer's Eventeny page: PBCC X, Mar 12-14, 2027, 2514 Arena Trl, Midland. Creator Booth deadline Feb 10, 2027; Exhibitor Booth Mar 11, 2027. Prices not shown on the event page. Attendance is an estimate.\n\nVerified 2026-10-28 against eventeny.com PBCC X 2027 (organizer page; Mar 12-14, 2027, Midland; creator booth deadline Feb 10).\n\n2026-12-04: verified on the organizer's Eventeny page (PBCC X 2027): Mar 12-14, 2027, 2514 Arena Trl, Midland; Creator Booth 2027 deadline Feb 10, 2027; Exhibitor Booth Mar 11; prices still not shown on the event page (fee stays null). The page now says 'celebrating 12 years', so desc changed from 'now in its tenth year'."
   },
   {
     "state": "TX",
@@ -2227,5 +2228,52 @@
     "lastVerified": "2026-12-01",
     "status": "verified",
     "notes": "Added 2026-12-01 from pineywoodsfiberfest.com (home, vendors, vendor rules, FAQ): Mar 5-6, 2027, Fri 9-5 and Sat 9-4, Canton Civic Center, 800 Flea Market Rd; no admission charge. Vendors page still says 2027 applications are open. Rules: applications due Sep 6, 2026; later ones reviewed on space available or waitlisted, so rollingDeadline. 10x10 $200, 10x20 $350, 10x30 $550, 10x40 $700, double endcap $400, quad endcap $750, corner +$25, fiber truck $300; one $25 door prize certificate required. Contracts and fees were due Nov 6, 2026 for the first round; cancellation deadline Jan 1, 2027; Texas sales tax permit due Jan 8, 2027. Applications approved by the organizer for a curated mix, no jury mentioned (treated as non-juried). The Google application form needs a sign-in, so it was not read. Attendance is an estimate."
+  },
+  {
+    "id": 118,
+    "name": "Yellow Rose Artisan Market",
+    "org": "Yellow Rose Artisan Market",
+    "city": "Seguin",
+    "state": "TX",
+    "type": "Standing market",
+    "start": "2026-12-13",
+    "end": "2026-12-13",
+    "deadline": "2026-12-13",
+    "fee": 50,
+    "admissionFee": null,
+    "attendance": 500,
+    "juried": false,
+    "outdoor": true,
+    "tags": [
+      "monthly",
+      "second sunday",
+      "fourth saturday",
+      "handmade only",
+      "downtown seguin"
+    ],
+    "desc": "Make-it-yourself artisan market on the downtown Seguin square (201 S Austin St), 2nd Sundays and most 4th Saturdays, 10–4. Pick one date on the online sign-up; a 10x10 outdoor space is $50 on the form, bring your own tent and tables.",
+    "sourceUrl": "https://yellowrosefiberfiesta.com/yellow-rose-artisan-market-seguin/",
+    "lastVerified": "2026-12-04",
+    "status": "verified",
+    "recurrence": {
+      "anchorWeekday": 0,
+      "ordinal": 2,
+      "spanDays": 1,
+      "activeMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        9,
+        10,
+        11,
+        12
+      ],
+      "deadline": {
+        "type": "rolling"
+      }
+    },
+    "notes": "Added 2026-12-04 from the organizer's own pages (yellowrosefiberfiesta.com/yellow-rose-artisan-market and /yellow-rose-artisan-market-seguin, same organizer as Yellow Rose Fiber Fiesta #115): every 2nd Sunday and 4th Saturday on the square at 201 S Austin St, Seguin; setup 8am, market 10-4; vendors must make what they sell (no MLM/direct sales/imports); outdoor rain or shine, no refunds. Vendors apply on the page's sign-up form by choosing one date, approval required, accepted vendors are invited to future dates; no deadline published, so recurrence deadline is rolling. Fee: page text says $40 for a 10x10 outdoor space with electricity, but the sign-up form prices One (10x10) at $50 and Two at $100; fee set to $50 (what the form charges). Dates on the form: Dec 13 and Dec 19, 2026 (third Saturday); 2027 Sundays Jan 10, Feb 14, Mar 14, Apr 11, May 9, Sep 12, Oct 10, Nov 14, Dec 12; 2027 Saturdays Jan 23, Feb 27, Mar 27, May 22, Jun 26, Jul 24, Aug 28, Sep 25, Oct 30, Nov 27, Dec 18. The recurrence models only the 2nd Sundays (no Sunday dates Jun-Aug); the Saturday dates don't follow one rule (Oct 30 is a 5th Saturday, Dec 18 a 3rd), so they are mentioned in desc only. Public admission not stated (null). Not juried (approval only). Attendance is an estimate."
   }
 ]
