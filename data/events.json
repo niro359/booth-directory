@@ -206,7 +206,7 @@
     "start": "2027-07-22",
     "end": "2027-07-25",
     "deadline": "2026-12-01",
-    "deadlineEstimated": true,
+    "rollingDeadline": true,
     "fee": null,
     "admissionFee": 70,
     "attendance": 32000,
@@ -217,7 +217,7 @@
     "sourceUrl": "https://animematsuri.com/artist-alley/",
     "lastVerified": "2026-08-05",
     "status": "verified",
-    "notes": "Anime and Japanese culture convention with a large artist alley and separate dealer hall. Table assignment by registration order. Corrected from a stale March placeholder — Anime Matsuri actually runs in July; the 2026 edition (Jul 23-26) is confirmed and uncancelled, and 2027 is set for Jul 22-25 (per Eventbrite, though organizers note dates may shift). Applications open Sept 8 with price tiers increasing Dec 1/Mar 1/Apr 1/Jun 1 - exact table price not published outside the application form, so the $380 figure and Dec 1 \"deadline\" (first price-increase date) are best-effort estimates. Public admission tiers are $65 Fri/$70 Sat/$45 Sun from the official badge page, but tied to the just-completed 2026 dates and carried as reference pricing since 2027 isn't priced yet.\n\n2026-11-20: checked animematsuri.com/artist-alley: page still shows the 2026 schedule (apps live Sept 8; price increases Dec 1/Mar 1/Apr 1/Jun 1; AM2026 Jul 23-26). Nothing posted for 2027 yet; lastVerified not bumped. Dec 1 is a price tier, not a close (see NEEDS-LINH).\n2026-11-24: animematsuri.com/artist-alley still shows the AM2026 schedule (Jul 23-26, 2026; apps live Sept 8; price increases Dec 1/Mar 1/Apr 1/Jun 1); no 2027 page or close date. lastVerified not bumped; still a price tier, not a deadline.\n\n2026-12-01: animematsuri.com/artist-alley still shows only the AM2026 schedule (Jul 23-26, 2026; price increases Dec 1/Mar 1/Apr 1/Jun 1); no 2027 page, price or close date. lastVerified not bumped. From tomorrow the Dec 1 price tier is a past date (see NEEDS-LINH).\n\n2026-12-04: animematsuri.com/artist-alley still shows only the AM2026 schedule (Jul 23-26, 2026; price increases Dec 1/Mar 1/Apr 1/Jun 1); no 2027 page. lastVerified not bumped; rolling-or-not decision still with Linh."
+    "notes": "Anime and Japanese culture convention with a large artist alley and separate dealer hall. Table assignment by registration order. Corrected from a stale March placeholder — Anime Matsuri actually runs in July; the 2026 edition (Jul 23-26) is confirmed and uncancelled, and 2027 is set for Jul 22-25 (per Eventbrite, though organizers note dates may shift). Applications open Sept 8 with price tiers increasing Dec 1/Mar 1/Apr 1/Jun 1 - exact table price not published outside the application form, so the $380 figure and Dec 1 \"deadline\" (first price-increase date) are best-effort estimates. Public admission tiers are $65 Fri/$70 Sat/$45 Sun from the official badge page, but tied to the just-completed 2026 dates and carried as reference pricing since 2027 isn't priced yet.\n\n2026-11-20: checked animematsuri.com/artist-alley: page still shows the 2026 schedule (apps live Sept 8; price increases Dec 1/Mar 1/Apr 1/Jun 1; AM2026 Jul 23-26). Nothing posted for 2027 yet; lastVerified not bumped. Dec 1 is a price tier, not a close (see NEEDS-LINH).\n2026-11-24: animematsuri.com/artist-alley still shows the AM2026 schedule (Jul 23-26, 2026; apps live Sept 8; price increases Dec 1/Mar 1/Apr 1/Jun 1); no 2027 page or close date. lastVerified not bumped; still a price tier, not a deadline.\n\n2026-12-01: animematsuri.com/artist-alley still shows only the AM2026 schedule (Jul 23-26, 2026; price increases Dec 1/Mar 1/Apr 1/Jun 1); no 2027 page, price or close date. lastVerified not bumped. From tomorrow the Dec 1 price tier is a past date (see NEEDS-LINH).\n\n2026-12-04: animematsuri.com/artist-alley still shows only the AM2026 schedule (Jul 23-26, 2026; price increases Dec 1/Mar 1/Apr 1/Jun 1); no 2027 page. lastVerified not bumped; rolling-or-not decision still with Linh.\n\n2026-12-10: switched to rolling (Linh's decision). Dec 1 was the first price-tier step, not a close; Artist Alley tables go by registration order, and the organizer page (still the AM2026 cycle) gives no close date. Price tiers step up Mar 1 / Apr 1 / Jun 1 per the last cycle."
   },
   {
     "id": 11,
@@ -308,8 +308,7 @@
     "lastVerified": "2026-12-08",
     "notes": "Large pop culture convention with tiered artist alley pricing by table location and corner access. Corrected from a placeholder May 2027 date - the confirmed, upcoming edition is Sep 11-13, 2026 at the Kay Bailey Hutchison Convention Center (2027 dates aren't announced yet). Standard 6x5 table is $480; premium 5x12 end-cap is $1,060. No fixed application deadline is published - tables sell until they run out, so this date is an estimated planning buffer, not an official cutoff. Public single-day admission is $58 Saturday/$48 Sunday/$33 Friday per the official ticketing partner's live checkout page (base price before service fee) — confirmed as current pricing, though the site notes \"advanced pricing\" ends Aug 27, 2026 and may step up to a higher tier before the show.\n\n2026-10-28 roll-forward: Sep 2026 edition ended. Official artist-alley page: 2027 is Jun 11-13, 'Apply for 2027' open, Standard 6x5 $505, Premium 5x12 $1,110. No deadline published (rolling). 2027 admission not yet published.\n\nVerified 2026-10-28 against fanexpohq.com/fanexpodallas/artist-alley (Jun 11-13, 2027; $505/$1,110; Apply for 2027 open).\n2026-12-08: verified fanexpohq.com/fanexpodallas/artist-alley: Jun 11-13, 2027, KBHCC; 'Apply for 2027' open; Standard $505, Premium $1,110. No deadline. Unchanged.",
     "status": "verified",
-    "rollingDeadline": true,
-    "notes": "Large pop culture convention with tiered artist alley pricing by table location and corner access. Corrected from a placeholder May 2027 date - the confirmed, upcoming edition is Sep 11-13, 2026 at the Kay Bailey Hutchison Convention Center (2027 dates aren't announced yet). Standard 6x5 table is $480; premium 5x12 end-cap is $1,060. No fixed application deadline is published - tables sell until they run out, so this date is an estimated planning buffer, not an official cutoff. Public single-day admission is $58 Saturday/$48 Sunday/$33 Friday per the official ticketing partner's live checkout page (base price before service fee) — confirmed as current pricing, though the site notes \"advanced pricing\" ends Aug 27, 2026 and may step up to a higher tier before the show.\n\n2026-10-28 roll-forward: Sep 2026 edition ended. Official artist-alley page: 2027 is Jun 11-13, 'Apply for 2027' open, Standard 6x5 $505, Premium 5x12 $1,110. No deadline published (rolling). 2027 admission not yet published.\n\nVerified 2026-10-28 against fanexpohq.com/fanexpodallas/artist-alley (Jun 11-13, 2027; $505/$1,110; Apply for 2027 open)."
+    "rollingDeadline": true
   },
   {
     "id": 17,
@@ -361,8 +360,7 @@
       "spanDays": 2,
       "activeMonths": [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
       "deadline": { "type": "daysBeforeStart", "days": 14 }
-    },
-    "notes": "Recurring Hill Country market on Boerne's historic Main Plaza, held the second weekend of every month, plus three bonus special-event dates not reflected in this listing's auto-computed schedule: a November Holiday Gift Market and two separate December markets (a Christmas Market and a Cowboy Christmas Market) — the organizer's own site cites these three extra dates in its attendance figures. Vendors reapply each month they want to participate. Booth fees must be paid by the 1st of the month before the show and are non-refundable, but the actual dollar amount isn't published online - the $40 here is a rough estimate based on comparable small-town Hill Country markets, not a confirmed price. Contact davidquerbach@eventsoffmain.com or (210) 844-8193 to confirm current pricing and attendance before applying. Public admission is inferred free — the official page lists public market hours with no fee mentioned, but there's no explicit \"free\" statement either.\n\nVerified 2026-10-28 against eventsoffmain.com + /vendors (second weekend monthly; $75 entry fee/booth; pay before the 1st of the prior month)."
+    }
   },
   {
     "id": 21,
@@ -458,8 +456,7 @@
     "sourceUrl": "http://www.artinthesquare.com/artistinfo",
     "lastVerified": "2026-12-08",
     "notes": "Long-running (26+ years) juried fine art festival at Southlake Town Square, run entirely by volunteers of the Southlake Women's Club to benefit Tarrant County charities, drawing 150+ artists and repeatedly ranked #1 by Art Fair SourceBook. Single booth (10'x10') is $550, double is $1,050, and there's a distinctive $300 Emerging Artist tier for developing DFW-area artists — plus a separate $40 non-refundable application fee. Public admission is confirmed free. Attendance is reported as \"tens of thousands\" across organizer and third-party sources, but no precise official total is published — the 40,000 shown is an order-of-magnitude estimate, not a hard count.\n\nVerified 2026-10-28 against artinthesquare.com/artistinfo (Apr 23-25, 2027; deadline Nov 11, 2026; $550/$1,050/$300 emerging; $40 app fee).\n2026-12-08: verified artinthesquare.com/artistinfo: Apr 23-25, 2027; application deadline Nov 11, 2026 (passed); info email Dec 9; booth fee/contract due Jan 20, 2027; $40 app fee, $550 / $1,050 / $300 emerging. No late call mentioned. Unchanged.",
-    "status": "verified",
-    "notes": "Long-running (26+ years) juried fine art festival at Southlake Town Square, run entirely by volunteers of the Southlake Women's Club to benefit Tarrant County charities, drawing 150+ artists and repeatedly ranked #1 by Art Fair SourceBook. Single booth (10'x10') is $550, double is $1,050, and there's a distinctive $300 Emerging Artist tier for developing DFW-area artists — plus a separate $40 non-refundable application fee. Public admission is confirmed free. Attendance is reported as \"tens of thousands\" across organizer and third-party sources, but no precise official total is published — the 40,000 shown is an order-of-magnitude estimate, not a hard count.\n\nVerified 2026-10-28 against artinthesquare.com/artistinfo (Apr 23-25, 2027; deadline Nov 11, 2026; $550/$1,050/$300 emerging; $40 app fee)."
+    "status": "verified"
   },
   {
     "id": 28,
@@ -887,8 +884,7 @@
     "sourceUrl": "https://www.sugarlandartsfest.com/artists/",
     "lastVerified": "2026-10-28",
     "notes": "Juried fine-art festival relocating for 2026 to Sugar Land Town Square, a walkable open-air setting - a new flagship venue for the event. CONFIRMED (via CW39 news coverage): 100+ juried artists across 16 fine-art mediums, 6,000+ expected attendees, and admission free for the first time in the festival's history ('art should be accessible to everyone'). The 2026 application deadline (May 31, 2026) has already passed as of this listing's verification - treat as a reference for the 2027 cycle. UNVERIFIED: exact booth fee isn't published beyond the organizer's claim of 'one of the most competitive booth fees in Texas' - the $350 shown is an estimate based on comparable Texas fine-art fairs (Cottonwood, Denton), not a confirmed price. Fills a total gap - no prior listing in Sugar Land/Fort Bend County.\n\nVerified 2026-10-28 against sugarlandartsfest.com/artists (Nov 6-8, 2026; deadline May 31; booths $300-$450, emerging $300; $25 app fee; free admission).\n\n2026-11-20: checked sugarlandartsfest.com/artists: still the 2026 timeline (Nov 6-8, 2026; deadline May 31, 2026). No 2027 dates yet, so not rolled forward.\n2026-12-08: checked sugarlandartsfest.com/artists: still the 2026 timeline (Nov 6-8, 2026; deadline May 31, 2026; Zapplication opened Mar 1, 2026). No 2027 dates or call yet; not rolled forward, lastVerified not bumped.",
-    "status": "verified",
-    "notes": "Juried fine-art festival relocating for 2026 to Sugar Land Town Square, a walkable open-air setting - a new flagship venue for the event. CONFIRMED (via CW39 news coverage): 100+ juried artists across 16 fine-art mediums, 6,000+ expected attendees, and admission free for the first time in the festival's history ('art should be accessible to everyone'). The 2026 application deadline (May 31, 2026) has already passed as of this listing's verification - treat as a reference for the 2027 cycle. UNVERIFIED: exact booth fee isn't published beyond the organizer's claim of 'one of the most competitive booth fees in Texas' - the $350 shown is an estimate based on comparable Texas fine-art fairs (Cottonwood, Denton), not a confirmed price. Fills a total gap - no prior listing in Sugar Land/Fort Bend County.\n\nVerified 2026-10-28 against sugarlandartsfest.com/artists (Nov 6-8, 2026; deadline May 31; booths $300-$450, emerging $300; $25 app fee; free admission).\n\n2026-11-20: checked sugarlandartsfest.com/artists: still the 2026 timeline (Nov 6-8, 2026; deadline May 31, 2026). No 2027 dates yet, so not rolled forward."
+    "status": "verified"
   },
   {
     "id": 55,
@@ -934,8 +930,7 @@
     "lastVerified": "2026-12-08",
     "notes": "Family-friendly tabletop/TTRPG/board-gaming convention at the Wichita Falls MPEC, started 2016 and now a 501(c)3 nonprofit (since late 2022) supporting academic financial aid. CONFIRMED: $100 per 10x10 vendor booth (includes 8' table, 2 passes, power), juried application (approval not guaranteed, prioritized by variety/programming/space). Attendance has grown from 400+ (2023) to 600+ (2024); one source separately cites 452 tickets for the most recent cycle, a discrepancy likely reflecting different counting methods (unique tickets vs. total attendance) - 650 shown here is a conservative growth-trend estimate, not an official count. The 2027 edition has shifted to May (prior years ran April) - dates are confirmed via the official vendor page, though not yet independently cross-confirmed elsewhere. Admission ($15 Fri/Sun, $25 Sat, $40 weekend) is carried over from the most recently completed cycle as reference pricing, not yet confirmed for 2027.\n\nVerified 2026-10-28 against fallscon.net/vendors (May 7-9, 2027, MPEC; $100 + processing; no deadline stated).\n2026-12-08: verified fallscon.net/vendors: May 7-9, 2027 at the MPEC; free to apply; 10x10 $100 + processing (42 available); approvals by variety, guests and space; pay within 14 days of approval or the spot is released. No deadline. Unchanged.",
     "status": "verified",
-    "rollingDeadline": true,
-    "notes": "Family-friendly tabletop/TTRPG/board-gaming convention at the Wichita Falls MPEC, started 2016 and now a 501(c)3 nonprofit (since late 2022) supporting academic financial aid. CONFIRMED: $100 per 10x10 vendor booth (includes 8' table, 2 passes, power), juried application (approval not guaranteed, prioritized by variety/programming/space). Attendance has grown from 400+ (2023) to 600+ (2024); one source separately cites 452 tickets for the most recent cycle, a discrepancy likely reflecting different counting methods (unique tickets vs. total attendance) - 650 shown here is a conservative growth-trend estimate, not an official count. The 2027 edition has shifted to May (prior years ran April) - dates are confirmed via the official vendor page, though not yet independently cross-confirmed elsewhere. Admission ($15 Fri/Sun, $25 Sat, $40 weekend) is carried over from the most recently completed cycle as reference pricing, not yet confirmed for 2027.\n\nVerified 2026-10-28 against fallscon.net/vendors (May 7-9, 2027, MPEC; $100 + processing; no deadline stated)."
+    "rollingDeadline": true
   },
   {
     "id": 57,
@@ -1113,8 +1108,7 @@
     "outdoor": false,
     "tags": ["fine art", "jury", "west texas", "indoor", "emerging artist"],
     "desc": "West Texas's premier juried art festival, held indoors at the Lubbock Memorial Civic Center, Apr 10–11. 10x10 booths with power and drape are $425 through Dec 15 ($475 after). Apply on ZAPPlication by Dec 16; after that a rolling jury fills the last spaces.",
-    "sourceUrl": "https://lubbockarts.org/",
-    "notes": "Added 2026-10-28. 49th annual, Apr 10-11, 2027. Deadline Nov 15, 2026 and $375-$800 booth range from aggregator listings (TheCraftMap/EntryThingy); confirm on lubbockarts.org. Separate NEA-funded Emerging Artist Program (free booth) closed Aug 31, 2026. Attendance is an estimate.\n\nVerified 2026-10-28 against lubbockartsfestival.org (Apr 10-11, 2027, Civic Center; admission $5 advance/$7 door) + zapplication.org ID 14653 ($35 app fee, closes ~Nov 15).\n\n2026-11-09: ZAPP 14653: deadline Nov 15 (late to Nov 17); 10x10 $375 early decision by Oct 31, $425 Nov 1-Dec 15, $475 Dec 16 to full; corner and 10x20 tiers higher."
+    "sourceUrl": "https://lubbockarts.org/"
   },
   {
     "state": "TX",
@@ -1164,8 +1158,9 @@
     "state": "TX",
     "admissionFee": null,
     "lastVerified": "2026-12-08",
-    "notes": "Added 2026-10-28. Official 2027 exhibitor application (JotForm): Artist Alley inline $275 / corner $350, electricity $65 advance / $165 on site, retailer $650/$800. Dates Apr 23-25, 2027 from multiple third-party listings (not yet on organizer site). Organizer warns of booth scams. Attendance is an estimate.\n\nVerified 2026-10-28 against official 2027 exhibitor JotForm (Apr 22-25, exhibit hall Fri-Sun, McAllen Convention Center; $275/$350; Artist Alley sold out, waitlist only).\n2026-12-08: verified the official 2027 JotForm: Apr 22 (Thu) to Apr 25, 2027; Artist Alley $275 inline / $350 corner, sold out, waitlist only; retailer $650/$800; electricity $65 advance / $165 on site; decisions within about 2 weeks; AI art not allowed in Artist Alley. Unchanged.",
+    "notes": "Added 2026-10-28. Official 2027 exhibitor application (JotForm): Artist Alley inline $275 / corner $350, electricity $65 advance / $165 on site, retailer $650/$800. Dates Apr 23-25, 2027 from multiple third-party listings (not yet on organizer site). Organizer warns of booth scams. Attendance is an estimate.\n\nVerified 2026-10-28 against official 2027 exhibitor JotForm (Apr 22-25, exhibit hall Fri-Sun, McAllen Convention Center; $275/$350; Artist Alley sold out, waitlist only).\n2026-12-08: verified the official 2027 JotForm: Apr 22 (Thu) to Apr 25, 2027; Artist Alley $275 inline / $350 corner, sold out, waitlist only; retailer $650/$800; electricity $65 advance / $165 on site; decisions within about 2 weeks; AI art not allowed in Artist Alley. Unchanged.\n\n2026-12-10: waitlist set to true (new field, Linh's decision): booths are full and the organizer is taking waitlist applications only, so the site shows 'Waitlist only' instead of a deadline or countdown.",
     "status": "verified",
+    "waitlist": true,
     "id": 74,
     "name": "South Texas Comic Con",
     "org": "South Texas Comic Con",
@@ -1181,8 +1176,7 @@
     "outdoor": false,
     "tags": ["artist alley", "comics", "rio grande valley", "convention center"],
     "desc": "The Rio Grande Valley's biggest pop culture convention, at the McAllen Convention Center. Artist Alley ($275 inline, $350 corner) is sold out; the official form is taking waitlist applications.",
-    "sourceUrl": "https://form.jotform.com/261474411954156",
-    "notes": "Added 2026-10-28. Official 2027 exhibitor application (JotForm): Artist Alley inline $275 / corner $350, electricity $65 advance / $165 on site, retailer $650/$800. Dates Apr 23-25, 2027 from multiple third-party listings (not yet on organizer site). Organizer warns of booth scams. Attendance is an estimate.\n\nVerified 2026-10-28 against official 2027 exhibitor JotForm (Apr 22-25, exhibit hall Fri-Sun, McAllen Convention Center; $275/$350; Artist Alley sold out, waitlist only)."
+    "sourceUrl": "https://form.jotform.com/261474411954156"
   },
   {
     "state": "TX",
@@ -1359,6 +1353,7 @@
     "admissionFee": null,
     "lastVerified": "2026-12-04",
     "status": "verified",
+    "waitlist": true,
     "id": 82,
     "name": "El Paso Comic Con",
     "org": "Fatman Events",
@@ -1375,7 +1370,7 @@
     "tags": ["comics", "artist alley", "no ai art", "far west texas"],
     "desc": "Pop culture convention at the El Paso Convention Center, with free Friday admission. Booths are sold out for 2027; juried applications now join a waitlist, offered in order received. Artist booths $350 (vendor $600); original work only.",
     "sourceUrl": "https://elpasocomiccon.com/vendor-application/",
-    "notes": "Added 2026-10-28 from official site: Mar 5-7, 2027. Vendor $600 10x10, Artist $350 10x10, Wall $400 8x10; all juried; Texas sales tax permit required; no AI. No deadline stated. Attendance is an estimate.\n\nVerified 2026-10-28 against elpasocomiccon.com + /vendor-application (Mar 5-7, 2027; artist booth $350, vendor $600; juried; no deadline listed).\n\n2026-12-01: lastVerified reset from 2026-11-27 to 2026-10-28: the Nov 27 run bumped it by mistake (meant for IKKiCON #81) without checking this listing.\n\n2026-12-04: elpasocomiccon.com/vendor-application now says '2027 Exhibitor Update: Booths Are Currently Sold Out. Applications are still being accepted for the waitlist', offered in application order; all juried; Vendor $600, Artist $350 10x10 unchanged; payment via Tixr link only if a space opens. Desc updated to say waitlist. Still rolling (no deadline); see NEEDS-LINH on how waitlist-only shows should display."
+    "notes": "Added 2026-10-28 from official site: Mar 5-7, 2027. Vendor $600 10x10, Artist $350 10x10, Wall $400 8x10; all juried; Texas sales tax permit required; no AI. No deadline stated. Attendance is an estimate.\n\nVerified 2026-10-28 against elpasocomiccon.com + /vendor-application (Mar 5-7, 2027; artist booth $350, vendor $600; juried; no deadline listed).\n\n2026-12-01: lastVerified reset from 2026-11-27 to 2026-10-28: the Nov 27 run bumped it by mistake (meant for IKKiCON #81) without checking this listing.\n\n2026-12-04: elpasocomiccon.com/vendor-application now says '2027 Exhibitor Update: Booths Are Currently Sold Out. Applications are still being accepted for the waitlist', offered in application order; all juried; Vendor $600, Artist $350 10x10 unchanged; payment via Tixr link only if a space opens. Desc updated to say waitlist. Still rolling (no deadline); see NEEDS-LINH on how waitlist-only shows should display.\n\n2026-12-10: waitlist set to true (new field, Linh's decision): booths are full and the organizer is taking waitlist applications only, so the site shows 'Waitlist only' instead of a deadline or countdown."
   },
   {
     "state": "TX",
@@ -2212,7 +2207,8 @@
     "sourceUrl": "https://bvfiberfest.com/vendors/",
     "lastVerified": "2026-12-01",
     "status": "verified",
-    "notes": "Added 2026-12-01 from bvfiberfest.com/vendors/ and the linked vendor application form: Mar 12-14, 2027 (setup Mar 11), Brazos Center, 3232 Briarcrest Dr, Bryan. Applications were due Oct 31, 2026 and are closed; the page takes waitlist applications until all vendor spaces are filled, contacted in order of application and by space/booth size. The deadline shown is the published Oct 31 (not rolling), because the regular call is closed. Commercial booths begin at $225; nonprofit info booth $50 / selling booth $100. Applications are reviewed before acceptance, no jury mentioned (treated as non-juried). Full fee list, admission and number of spaces not published on the pages read. Cancellations 50% until Feb 12. Attendance is an estimate. Also called Brazos Valley Fiber Fest."
+    "waitlist": true,
+    "notes": "Added 2026-12-01 from bvfiberfest.com/vendors/ and the linked vendor application form: Mar 12-14, 2027 (setup Mar 11), Brazos Center, 3232 Briarcrest Dr, Bryan. Applications were due Oct 31, 2026 and are closed; the page takes waitlist applications until all vendor spaces are filled, contacted in order of application and by space/booth size. The deadline shown is the published Oct 31 (not rolling), because the regular call is closed. Commercial booths begin at $225; nonprofit info booth $50 / selling booth $100. Applications are reviewed before acceptance, no jury mentioned (treated as non-juried). Full fee list, admission and number of spaces not published on the pages read. Cancellations 50% until Feb 12. Attendance is an estimate. Also called Brazos Valley Fiber Fest.\n\n2026-12-10: waitlist set to true (new field, Linh's decision): booths are full and the organizer is taking waitlist applications only, so the site shows 'Waitlist only' instead of a deadline or countdown."
   },
   {
     "id": 117,

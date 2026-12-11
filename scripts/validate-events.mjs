@@ -64,6 +64,17 @@ function main() {
   const warnings = [];
   const seenIds = new Set();
 
+  // JSON.parse silently keeps the last of two identical keys, so an update written into the
+  // first copy never shows up. Catch that in the raw text (one listing object per "\n  {").
+  raw.replace(/\r\n/g, "\n").split(/\n  \{/).slice(1).forEach((chunk) => {
+    const keys = [...chunk.matchAll(/\n    "([A-Za-z]+)":/g)].map((m) => m[1]);
+    const dups = [...new Set(keys.filter((k, j) => keys.indexOf(k) !== j))];
+    if (dups.length) {
+      const id = (chunk.match(/\n    "id": (\d+),/) || [])[1] ?? "?";
+      errors.push(`listing id ${id}: duplicate key(s) ${dups.map((k) => `"${k}"`).join(", ")}; only the last one is read`);
+    }
+  });
+
   events.forEach((ev, i) => {
     const label = ev && ev.name ? `"${ev.name}" (index ${i})` : `index ${i}`;
 
@@ -114,6 +125,9 @@ function main() {
     }
     if ("rollingDeadline" in ev && typeof ev.rollingDeadline !== "boolean") {
       errors.push(`${label}: "rollingDeadline" should be a boolean, got ${typeOf(ev.rollingDeadline)}`);
+    }
+    if ("waitlist" in ev && typeof ev.waitlist !== "boolean") {
+      errors.push(`${label}: "waitlist" should be a boolean, got ${typeOf(ev.waitlist)}`);
     }
     if ("deadlineEstimated" in ev && typeof ev.deadlineEstimated !== "boolean") {
       errors.push(`${label}: "deadlineEstimated" should be a boolean, got ${typeOf(ev.deadlineEstimated)}`);

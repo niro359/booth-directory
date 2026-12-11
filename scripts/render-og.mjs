@@ -48,7 +48,11 @@ function render(name, data) {
       `--screenshot=${tmp}`, `${TEMPLATE}#${b64url(data)}`,
     ], { stdio: "ignore", timeout: 60000 });
   } catch { /* Edge exits non-zero on some machines even when the screenshot is written */ }
+  // msedge.exe can return before the headless browser has written the file: wait up to 20 s for it.
+  const sleeper = new Int32Array(new SharedArrayBuffer(4));
+  for (let i = 0; i < 40 && !(fs.existsSync(tmp) && fs.statSync(tmp).size > 0); i++) Atomics.wait(sleeper, 0, 0, 500);
   if (!fs.existsSync(tmp)) throw new Error(`render failed: ${name}`);
+  Atomics.wait(sleeper, 0, 0, 500); // let Edge finish writing before the move
   fs.renameSync(tmp, file);
   manifest[name] = key;
   return true;
@@ -58,7 +62,8 @@ function eventCard(raw) {
   const e = withRecurrence(raw, TODAY);
   const recurring = !!raw.recurrence;
   const cadence = raw.tags.includes("weekly") ? "Weekly" : raw.tags.includes("monthly") ? "Monthly" : "Recurring";
-  const apply = e.rollingDeadline ? ["Apply", "Rolling"]
+  const apply = e.waitlist ? ["Apply", "Waitlist"]
+    : e.rollingDeadline ? ["Apply", "Rolling"]
     : recurring ? ["Apply", cadence]
     : ["Apply by", `${e.deadlineEstimated ? "~" : ""}${fmtShort(e.deadline)}`, e.deadlineEstimated ? "est." : ""];
   return {

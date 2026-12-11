@@ -577,7 +577,7 @@ export default function BoothDirectory() {
   const effectiveEvents = useMemo(() => EVENTS.map(withRecurrence).filter(e => daysFrom(e.end) >= 0), []);
 
   const results = useMemo(() => {
-    let out = effectiveEvents.map(e => ({ ...e, _s: matchScore(e, q), _dl: e.rollingDeadline ? daysFrom(e.end) : daysFrom(e.deadline) }))
+    let out = effectiveEvents.map(e => ({ ...e, _s: matchScore(e, q), _dl: (e.rollingDeadline || e.waitlist) ? daysFrom(e.end) : daysFrom(e.deadline) }))
       .filter(e => e._s > 0)
       .filter(e => !types.length || types.includes(e.type))
       .filter(e => state === "all" || e.state === state)
@@ -602,7 +602,7 @@ export default function BoothDirectory() {
 
   /* rail geometry: 210-day window */
   const WINDOW = 210;
-  const railItems = results.filter(e => !e.rollingDeadline && e._dl >= 0 && e._dl <= WINDOW);
+  const railItems = results.filter(e => !e.rollingDeadline && !e.waitlist && e._dl >= 0 && e._dl <= WINDOW);
   const months = useMemo(() => {
     const out = []; const cur = new Date(TODAY);
     cur.setDate(1);
@@ -836,14 +836,16 @@ export default function BoothDirectory() {
 
                     <dl className="bth-data">
                       <div className="bth-datum"><dt>Event dates</dt><dd>{fmtRange(e.start, e.end)}</dd></div>
-                      <div className="bth-datum"><dt>Apply by</dt><dd title={e.deadlineEstimated ? "Estimated from last year's date. The organizer hasn't posted this year's yet." : undefined}>{e.rollingDeadline ? "Rolling" : e.deadlineEstimated ? `~${fmtShort(e.deadline)} est.` : fmtShort(e.deadline)}</dd></div>
+                      <div className="bth-datum"><dt>Apply by</dt><dd title={e.deadlineEstimated ? "Estimated from last year's date. The organizer hasn't posted this year's yet." : undefined}>{e.waitlist ? "Waitlist" : e.rollingDeadline ? "Rolling" : e.deadlineEstimated ? `~${fmtShort(e.deadline)} est.` : fmtShort(e.deadline)}</dd></div>
                       <div className="bth-datum"><dt>Booth from</dt><dd>{e.fee == null ? "TBA" : e.fee === 0 ? "No fee" : `$${e.fee.toLocaleString()}`}</dd></div>
                       <div className="bth-datum"><dt>Public admission</dt><dd>{e.admissionFee == null ? "Unconfirmed" : e.admissionFee === 0 ? "Free" : `$${e.admissionFee.toLocaleString()}`}</dd></div>
                       <div className="bth-datum"><dt>Attendance</dt><dd>~{e.attendance >= 1000 ? `${Math.round(e.attendance / 1000)}k` : e.attendance}</dd></div>
                     </dl>
 
                     <div className="bth-badges">
-                      {e.rollingDeadline ? (
+                      {e.waitlist ? (
+                        <span className="bth-badge b-mute">Waitlist only</span>
+                      ) : e.rollingDeadline ? (
                         <span className="bth-badge b-grass">Rolling — no fixed deadline</span>
                       ) : (
                         <>

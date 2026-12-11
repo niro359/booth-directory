@@ -4,7 +4,7 @@ import { daysBetween, withRecurrence } from "../../src/lib/schedule.js";
 
 export function roundupRows(events, today) {
   return events
-    .filter(e => !e.recurrence && !e.rollingDeadline)
+    .filter(e => !e.recurrence && !e.rollingDeadline && !e.waitlist)
     .map(e => withRecurrence(e, today))
     .filter(e => e.juried || e.type === "Art fair" || e.type === "Convention")
     .filter(e => e.deadline !== e.start) // a "deadline" that's just the show date means first come, not a real cutoff

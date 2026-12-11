@@ -41,7 +41,7 @@ const feeShort = (e) => e.fee == null ? "TBA" : e.fee === 0 ? "No fee" : money(e
 const admissionText = (e) => e.admissionFee == null ? "Unconfirmed" : e.admissionFee === 0 ? "Free" : money(e.admissionFee);
 const attendanceText = (e) => `About ${e.attendance >= 1000 ? `${Math.round(e.attendance / 1000)}k` : e.attendance}`;
 const entryText = (e) => e.juried ? "Juried (panel review)" : "Open registration";
-const deadlineText = (e) => e.rollingDeadline ? "Rolling, no fixed deadline"
+const deadlineText = (e) => e.waitlist ? "Waitlist only (regular spots are closed)" : e.rollingDeadline ? "Rolling, no fixed deadline"
   : e.deadlineEstimated ? `About ${fmtLong(e.deadline)} (estimated)` : fmtLong(e.deadline);
 const ogImage = (slug) => fs.existsSync(path.join(ROOT, "public", "og", `${slug}.png`)) ? `${SITE}/og/${slug}.png` : `${SITE}/og/default.png`;
 const write = (rel, html) => {
@@ -106,7 +106,7 @@ const footer = `<footer class="pg-foot">
 /* ---------- per-listing pages ---------- */
 const current = EVENTS.map(e => withRecurrence(e, TODAY));
 const upcomingDeadlines = current
-  .filter(e => !e.rollingDeadline && daysBetween(e.deadline, TODAY) >= 0 && daysBetween(e.end, TODAY) >= 0)
+  .filter(e => !e.rollingDeadline && !e.waitlist && daysBetween(e.deadline, TODAY) >= 0 && daysBetween(e.end, TODAY) >= 0)
   .sort((a, b) => a.deadline.localeCompare(b.deadline));
 
 function eventPage(raw) {
@@ -121,7 +121,7 @@ function eventPage(raw) {
     : `${e.name} ${year} vendor application: deadline, booth fee, jury | Maker Marketplaces`;
   const description = [
     `${e.name} in ${e.city}, ${e.state} (${e.type.toLowerCase()}, ${fmtRange(e.start, e.end)}${recurring ? "" : `, ${year}`}).`,
-    e.rollingDeadline ? "Rolling applications." : `Apply by ${e.deadlineEstimated ? "about " : ""}${fmtShort(e.deadline)}${e.deadlineEstimated ? " (estimated)" : ""}.`,
+    e.waitlist ? "Waitlist applications only." : e.rollingDeadline ? "Rolling applications." : `Apply by ${e.deadlineEstimated ? "about " : ""}${fmtShort(e.deadline)}${e.deadlineEstimated ? " (estimated)" : ""}.`,
     e.fee == null ? "Booth fee not published yet." : e.fee === 0 ? "No booth fee." : `Booth from ${money(e.fee)}.`,
     e.juried ? "Juried." : "Open registration.",
     e.status === "verified" && e.lastVerified ? `Checked against the organizer's page ${fmtShort(e.lastVerified)}.` : "",
@@ -143,7 +143,7 @@ function eventPage(raw) {
   };
 
   const more = upcomingDeadlines.filter(x => x.id !== e.id).slice(0, 6);
-  const live = { start: raw.start, end: raw.end, deadline: raw.deadline, rollingDeadline: !!raw.rollingDeadline, recurrence: raw.recurrence || null };
+  const live = { start: raw.start, end: raw.end, deadline: raw.deadline, rollingDeadline: !!raw.rollingDeadline, waitlist: !!raw.waitlist, recurrence: raw.recurrence || null };
 
   return `${head({ title, description, canonical: url, image: ogImage(slug), jsonLd })}
 <body class="pg">
@@ -209,10 +209,11 @@ const raw = JSON.parse(document.getElementById("ev-data").textContent);
 const e = withRecurrence(raw, today);
 if (raw.recurrence) {
   document.getElementById("f-dates").textContent = fmtRange(e.start, e.end);
-  if (!e.rollingDeadline) document.getElementById("f-deadline").textContent = fmtShort(e.deadline);
+  if (!e.rollingDeadline && !e.waitlist) document.getElementById("f-deadline").textContent = fmtShort(e.deadline);
 }
 const badge = document.getElementById("days-badge");
-if (e.rollingDeadline) { badge.textContent = "Rolling applications"; badge.className = "pg-badge b-grass"; }
+if (e.waitlist) { badge.textContent = "Waitlist only"; badge.className = "pg-badge b-mute"; }
+else if (e.rollingDeadline) { badge.textContent = "Rolling applications"; badge.className = "pg-badge b-grass"; }
 else {
   const n = daysBetween(e.deadline, today), u = urgency(n);
   badge.textContent = n < 0 ? "Deadline passed" : n === 0 ? "Closes today" : n + (n === 1 ? " day left" : " days left");
