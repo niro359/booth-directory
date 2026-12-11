@@ -16,6 +16,7 @@ import { execFileSync } from "node:child_process";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { startOfToday, fmtShort, withRecurrence, slugMap, daysBetween } from "../src/lib/schedule.js";
 import { roundupRows } from "./lib/roundup.mjs";
+import { HUBS } from "../src/lib/hubs.js";
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const OUT = path.join(ROOT, "public", "og");
@@ -101,6 +102,20 @@ tick(render("juried-deadlines", {
   facts: [["Open calls", String(rows.length)], ["Next closes", rows[0] ? fmtShort(rows[0].deadline) : "–"]],
   size: 80,
 }));
+
+// browse pages: same counting as scripts/build-pages.mjs hubRows()
+for (const hub of HUBS) {
+  const cur = EVENTS.map(e => withRecurrence(e, TODAY)).filter(e => daysBetween(e.end, TODAY) >= 0 && hub.match(e));
+  const anytime = (e) => !!(e.recurrence || e.rollingDeadline || e.waitlist || (!e.recurrence && e.deadline === e.start));
+  const dated = cur.filter(e => !anytime(e) && daysBetween(e.deadline, TODAY) >= 0).sort((a, b) => a.deadline.localeCompare(b.deadline));
+  const open = dated.length + cur.filter(anytime).length;
+  tick(render(`hub-${hub.key}`, {
+    kicker: "Texas · vendor applications",
+    titleHtml: hub.ogTitle,
+    facts: [["Taking vendors", String(open)], ["Next deadline", dated[0] ? fmtShort(dated[0].deadline) : "Rolling"]],
+    size: hub.ogTitle.replace(/<[^>]+>|&amp;/g, "x").length > 34 ? 68 : 80,
+  }));
+}
 
 for (const raw of EVENTS) {
   const e = withRecurrence(raw, TODAY);

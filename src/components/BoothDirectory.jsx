@@ -2,6 +2,7 @@ import React, { useState, useMemo, useEffect, useRef } from "react";
 import EVENTS from "../../data/events.json";
 import { TYPES } from "../constants.js";
 import { useLocalStorage } from "../hooks/useLocalStorage.js";
+import { HUBS } from "../lib/hubs.js";
 import {
   MON, parseDate, startOfToday, daysBetween, fmtShort, fmtRange, urgency,
   withRecurrence as withRecurrenceAt, slugMap, eventPath,
@@ -423,6 +424,12 @@ const CSS = `
   margin-left:auto;text-decoration:none;border-bottom:1.5px solid var(--pink);
 }
 .bth-raillink:hover{color:var(--pink);}
+
+/* ---------- browse links ---------- */
+.bth-hubs{margin-top:40px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.bth-hubs-label{font-family:var(--f-data);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-45);margin-right:4px}
+.bth-hubs a{font-family:var(--f-data);font-size:12px;letter-spacing:.02em;color:var(--ink);text-decoration:none;border:1.5px solid var(--ink);background:var(--stock-2);padding:6px 10px;transition:transform .18s cubic-bezier(.2,1.5,.4,1),box-shadow .18s}
+.bth-hubs a:hover{background:var(--yellow);transform:translate(-2px,-2px);box-shadow:3px 3px 0 var(--ink)}
 
 /* ---------- footnote ---------- */
 .bth-foot{
@@ -920,6 +927,12 @@ export default function BoothDirectory() {
             </div>
           </div>
         </section>
+
+        <nav className="bth-hubs" aria-label="Browse Texas lists">
+          <span className="bth-hubs-label">Browse</span>
+          <a href="/texas-juried-show-deadlines/">Juried deadlines</a>
+          {HUBS.map(h => <a key={h.key} href={h.path}>{h.label}</a>)}
+        </nav>
 
         <footer className="bth-foot">
           <div>Make the thing. Ship the thing. <span style={{ color: "var(--ink)" }}>Book the booth.</span></div>

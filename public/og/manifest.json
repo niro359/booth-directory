@@ -86,5 +86,12 @@
  "yellow-rose-fiber-fiesta": "{\"kicker\":\"Craft fair · Seguin, TX\",\"title\":\"Yellow Rose Fiber Fiesta\",\"facts\":[[\"Apply by\",\"Apr 15\",\"\"],[\"Booth\",\"$200\"],[\"Entry\",\"Open\"]],\"foot\":\"<b>✓</b> checked Dec 1 · makermarketplaces.com\"}",
  "brazos-valley-fiber-festival": "{\"kicker\":\"Craft fair · Bryan, TX\",\"title\":\"Brazos Valley Fiber Festival\",\"facts\":[[\"Apply\",\"Waitlist\"],[\"Booth\",\"$225\"],[\"Entry\",\"Open\"]],\"foot\":\"<b>✓</b> checked Dec 1 · makermarketplaces.com\"}",
  "piney-woods-fiber-fest": "{\"kicker\":\"Craft fair · Canton, TX\",\"title\":\"Piney Woods Fiber Fest\",\"facts\":[[\"Apply\",\"Rolling\"],[\"Booth\",\"$200\"],[\"Entry\",\"Open\"]],\"foot\":\"<b>✓</b> checked Dec 1 · makermarketplaces.com\"}",
- "yellow-rose-artisan-market": "{\"kicker\":\"Standing market · Seguin, TX\",\"title\":\"Yellow Rose Artisan Market\",\"facts\":[[\"Apply\",\"Rolling\"],[\"Booth\",\"$50\"],[\"Entry\",\"Open\"]],\"foot\":\"<b>✓</b> checked Dec 4 · makermarketplaces.com\"}"
+ "yellow-rose-artisan-market": "{\"kicker\":\"Standing market · Seguin, TX\",\"title\":\"Yellow Rose Artisan Market\",\"facts\":[[\"Apply\",\"Rolling\"],[\"Booth\",\"$50\"],[\"Entry\",\"Open\"]],\"foot\":\"<b>✓</b> checked Dec 4 · makermarketplaces.com\"}",
+ "hub-austin": "{\"kicker\":\"Texas · vendor applications\",\"titleHtml\":\"Austin craft fairs &amp; <em>markets</em>\",\"facts\":[[\"Taking vendors\",\"9\"],[\"Next deadline\",\"Jan 8\"]],\"size\":80}",
+ "hub-dfw": "{\"kicker\":\"Texas · vendor applications\",\"titleHtml\":\"Dallas–Fort Worth craft fairs &amp; <em>markets</em>\",\"facts\":[[\"Taking vendors\",\"10\"],[\"Next deadline\",\"Dec 18\"]],\"size\":68}",
+ "hub-houston": "{\"kicker\":\"Texas · vendor applications\",\"titleHtml\":\"Houston craft fairs &amp; <em>markets</em>\",\"facts\":[[\"Taking vendors\",\"8\"],[\"Next deadline\",\"Oct 27\"]],\"size\":80}",
+ "hub-san-antonio": "{\"kicker\":\"Texas · vendor applications\",\"titleHtml\":\"San Antonio &amp; Hill Country <em>markets</em>\",\"facts\":[[\"Taking vendors\",\"13\"],[\"Next deadline\",\"Jan 14\"]],\"size\":68}",
+ "hub-artist-alley": "{\"kicker\":\"Texas · vendor applications\",\"titleHtml\":\"Texas artist alley <em>applications</em>\",\"facts\":[[\"Taking vendors\",\"11\"],[\"Next deadline\",\"Jan 6\"]],\"size\":80}",
+ "hub-craft-fairs": "{\"kicker\":\"Texas · vendor applications\",\"titleHtml\":\"Texas craft fairs &amp; maker <em>markets</em>\",\"facts\":[[\"Taking vendors\",\"17\"],[\"Next deadline\",\"Dec 18\"]],\"size\":68}",
+ "hub-monthly": "{\"kicker\":\"Texas · vendor applications\",\"titleHtml\":\"Texas monthly <em>markets</em>\",\"facts\":[[\"Taking vendors\",\"24\"],[\"Next deadline\",\"Feb 1\"]],\"size\":80}"
 }

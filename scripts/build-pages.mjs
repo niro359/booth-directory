@@ -3,6 +3,8 @@
 //
 //   dist/events/<slug>/index.html          one page per listing
 //   dist/texas-juried-show-deadlines/      roundup of juried / con deadlines
+//   dist/<hub path>/                        browse pages per metro and kind of show
+//                                          (definitions in src/lib/hubs.js)
 //   dist/sitemap.xml, dist/robots.txt      discovery
 //   dist/js/schedule.js                    shared date logic, so each page
 //                                          recomputes "N days left" (and the
@@ -20,6 +22,7 @@ import {
   slugMap, eventPath, MONTH_LONG, parseDate,
 } from "../src/lib/schedule.js";
 import { roundupRows } from "./lib/roundup.mjs";
+import { HUBS, hubsFor } from "../src/lib/hubs.js";
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DIST = path.join(ROOT, "dist");
@@ -194,7 +197,7 @@ ${topbar}
     <ul class="pg-list">
       ${more.map(x => `<li data-deadline="${x.deadline}"><a href="${eventPath(SLUGS.get(x.id))}"><span class="pg-list-date">${x.deadlineEstimated ? "~" : ""}${esc(fmtShort(x.deadline))}</span><span class="pg-list-name">${esc(x.name)}</span><span class="pg-list-meta">${esc(x.city)} · ${esc(feeShort(x))}${x.juried ? " · juried" : ""}</span></a></li>`).join("\n      ")}
     </ul>
-    <p class="pg-morelinks"><a href="${ROUNDUP_PATH}">Juried show &amp; artist alley deadlines</a> · <a href="/">Search all Texas listings</a></p>
+    <p class="pg-morelinks">${hubsFor(e).map(h => `<a href="${h.path}">More: ${esc(h.label)}</a> · `).join("")}<a href="${ROUNDUP_PATH}">Juried show &amp; artist alley deadlines</a> · <a href="/">Search all Texas listings</a></p>
   </section>` : ""}
 
   ${crew}
@@ -281,6 +284,104 @@ ${topbar}
     </div>
   </section>`).join("\n  ")}
 
+  ${hubNav(ROUNDUP_PATH)}
+  ${crew}
+</main>
+${footer}
+</div>
+<script type="module">
+import { startOfToday, daysBetween, urgency } from "/js/schedule.js";
+const today = startOfToday();
+document.querySelectorAll("[data-deadline]").forEach(r => {
+  const n = daysBetween(r.dataset.deadline, today);
+  if (n < 0) { r.remove(); return; }
+  const tag = r.querySelector(".pg-left");
+  tag.textContent = n === 0 ? "today" : n + "d left"; tag.className = "pg-left u-" + urgency(n); tag.hidden = false;
+});
+document.querySelectorAll("[data-month]").forEach(m => { if (!m.querySelector("[data-deadline]")) m.remove(); });
+</script>
+</body>
+</html>`;
+}
+
+
+/* ---------- browse pages: one per metro and per kind of show ---------- */
+const todayIso = () => `${TODAY.getFullYear()}-${String(TODAY.getMonth() + 1).padStart(2, "0")}-${String(TODAY.getDate()).padStart(2, "0")}`;
+const cadenceOf = (e) => (e.tags || []).includes("weekly") ? "Weekly" : (e.tags || []).includes("monthly") ? "Monthly" : "Recurring";
+
+function hubNav(currentPath) {
+  const links = [{ path: ROUNDUP_PATH, label: "Juried art fair & artist alley deadlines" }, ...HUBS]
+    .filter(h => h.path !== currentPath);
+  return `<section class="pg-hubs">
+    <h2 class="pg-h2">More Texas lists</h2>
+    <ul class="pg-hublist">
+      ${links.map(h => `<li><a href="${h.path}">${esc(h.label)}</a></li>`).join("\n      ")}
+      <li><a href="/">Search everything</a></li>
+    </ul>
+  </section>`;
+}
+
+export function hubRows(hub) {
+  const cur = EVENTS.map(e => withRecurrence(e, TODAY)).filter(e => daysBetween(e.end, TODAY) >= 0 && hub.match(e));
+  const firstCome = (e) => !e.recurrence && e.deadline === e.start;
+  const anytimeOf = (e) => !!(e.recurrence || e.rollingDeadline || e.waitlist || firstCome(e));
+  const dated = cur.filter(e => !anytimeOf(e) && daysBetween(e.deadline, TODAY) >= 0)
+    .sort((a, b) => a.deadline.localeCompare(b.deadline) || a.start.localeCompare(b.start));
+  const anytime = cur.filter(anytimeOf).sort((a, b) => a.start.localeCompare(b.start));
+  const closed = cur.filter(e => !anytimeOf(e) && daysBetween(e.deadline, TODAY) < 0).length;
+  return { dated, anytime, closed, all: [...dated, ...anytime] };
+}
+
+function hubRow(e, dated) {
+  const recurring = !!e.recurrence;
+  const status = e.waitlist ? "Waitlist" : e.rollingDeadline ? "Rolling" : recurring ? cadenceOf(e) : "First come";
+  const when = recurring ? `next ${fmtRange(e.start, e.end)}` : `${fmtRange(e.start, e.end)}, ${parseDate(e.start).getFullYear()}`;
+  return `<a class="pg-tr" role="row" href="${eventPath(SLUGS.get(e.id))}"${dated ? ` data-deadline="${e.deadline}"` : ""}>
+        <span class="pg-td-date" role="cell"><b>${dated ? `${e.deadlineEstimated ? "~" : ""}${esc(fmtShort(e.deadline))}` : esc(status)}</b>${dated ? `<i class="pg-left" hidden></i>` : ""}</span>
+        <span class="pg-td-name" role="cell"><b>${esc(e.name)}</b><small>${esc(e.city)} · ${esc(when)} · ${esc(e.type)}</small></span>
+        <span role="cell">${esc(feeShort(e))}</span>
+        <span role="cell">${e.juried ? "Juried" : "Open"}${e.status !== "verified" ? `<small class="pg-unv">not re-checked</small>` : ""}</span>
+      </a>`;
+}
+
+function hubTable(heading, rows, dated, firstCol) {
+  if (!rows.length) return "";
+  return `<section class="pg-month"${dated ? " data-month" : ""}>
+    <h2 class="pg-h2">${heading}</h2>
+    <div class="pg-table" role="table">
+      <div class="pg-tr pg-th" role="row"><span role="columnheader">${firstCol}</span><span role="columnheader">Show</span><span role="columnheader">Booth</span><span role="columnheader">Entry</span></div>
+      ${rows.map(e => hubRow(e, dated)).join("\n      ")}
+    </div>
+  </section>`;
+}
+
+function hubPage(hub) {
+  const { dated, anytime, closed, all } = hubRows(hub);
+  const url = SITE + hub.path;
+  const description = `${all.length} ${hub.label === "Monthly markets" ? "Texas monthly markets" : `${hub.label} shows`} taking vendors, with booth fees, deadlines and jury info, checked against organizer pages.${dated[0] ? ` Next deadline: ${fmtShort(dated[0].deadline)}.` : ""}`;
+  const jsonLd = {
+    "@context": "https://schema.org", "@type": "ItemList", name: hub.title,
+    itemListElement: all.map((e, i) => ({ "@type": "ListItem", position: i + 1, url: SITE + eventPath(SLUGS.get(e.id)), name: e.name })),
+  };
+  return `${head({ title: `${hub.title} | Maker Marketplaces`, description, canonical: url, image: `${SITE}/og/hub-${hub.key}.png`, jsonLd })}
+<body class="pg">
+<div class="pg-grain"></div>
+<div class="pg-wrap">
+${topbar}
+<main>
+  <section class="pg-event">
+    <div class="pg-kicker">Texas · ${all.length} listings · Updated ${esc(fmtLong(todayIso()))}</div>
+    <h1 class="pg-h1">${hub.h1}</h1>
+    <p class="pg-lede">${esc(hub.lede)}</p>
+    <p class="pg-fine">A "~" means the date is estimated from last year because the organizer hasn't posted this year's. Fees and dates change, so the organizer's page is the final word.</p>
+  </section>
+
+  ${hubTable("Deadlines coming up", dated, true, "Apply by")}
+  ${hubTable("Apply any time", anytime, false, "How")}
+  ${!all.length ? `<p class="pg-note">Nothing open here right now. <a href="/">Search all Texas listings</a>.</p>` : ""}
+  ${closed ? `<p class="pg-fine">${closed} more ${closed === 1 ? "show" : "shows"} here ${closed === 1 ? "has" : "have"} already closed applications for their next show. They're still in the <a href="/">full directory</a>.</p>` : ""}
+
+  ${hubNav(hub.path)}
   ${crew}
 </main>
 ${footer}
@@ -365,6 +466,10 @@ a.pg-tr:hover{background:#fff}a.pg-tr:hover b{color:var(--pink)}
 .pg-td-name small,.pg-unv{display:block;font-size:11.5px;color:var(--ink-45);margin-top:2px}
 .pg-left{display:inline-block;font-style:normal;font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;margin-top:4px;padding:1px 6px;border:1.5px solid var(--ink)}
 .pg-left.u-soon{background:var(--pink);color:#fff}.pg-left.u-mid{background:var(--yellow)}.pg-left.u-far{background:var(--aqua);color:#fff}
+.pg-hubs{margin:40px 0 0;padding-top:20px;border-top:2px solid var(--ink)}
+.pg-hublist{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.pg-hublist a{display:inline-block;font-family:var(--f-data);font-size:12.5px;letter-spacing:.02em;border:1.5px solid var(--ink);background:var(--stock-2);padding:7px 11px;text-decoration:none;transition:transform .18s cubic-bezier(.2,1.5,.4,1),box-shadow .18s}
+.pg-hublist a:hover{background:var(--yellow);transform:translate(-2px,-2px);box-shadow:3px 3px 0 var(--ink)}
 .pg-crew{margin:48px 0 0;padding:22px;border:2.5px solid var(--ink);background:var(--yellow);display:flex;gap:20px;flex-wrap:wrap;align-items:center;justify-content:space-between}
 .pg-crew h2{font-family:var(--f-display);font-weight:900;font-stretch:120%;text-transform:uppercase;font-size:clamp(24px,4vw,34px);margin:0 0 6px;line-height:1}
 .pg-crew h2 em{font-style:normal;color:var(--pink)}
@@ -413,8 +518,10 @@ for (const raw of EVENTS) {
   if (daysBetween(e.end, TODAY) >= 0) listed.push(eventPath(slug));
 }
 write(path.join(ROUNDUP_PATH, "index.html"), roundupPage());
-write("sitemap.xml", sitemap(["/", ROUNDUP_PATH, ...listed]));
+for (const hub of HUBS) write(path.join(hub.path, "index.html"), hubPage(hub));
+write("sitemap.xml", sitemap(["/", ROUNDUP_PATH, ...HUBS.map(h => h.path), ...listed]));
 const robots = fs.existsSync(path.join(DIST, "robots.txt")) ? fs.readFileSync(path.join(DIST, "robots.txt"), "utf8").trimEnd() : "User-agent: *\nAllow: /";
 if (!robots.includes("Sitemap:")) write("robots.txt", `${robots}\n\nSitemap: ${SITE}/sitemap.xml\n`);
 
 console.log(`build-pages: ${EVENTS.length} listing pages (${listed.length} current, in sitemap), roundup with ${roundupRowsNow().length} deadlines`);
+console.log(`build-pages: browse pages ${HUBS.map(h => { const r = hubRows(h); return `${h.key} ${r.dated.length}+${r.anytime.length}`; }).join(", ")}`);
