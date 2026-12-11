@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="100 100 880 880">
+  <!-- Maker Marketplaces mark: same shapes and colors as the Instagram/Facebook profile picture -->
+  <rect x="100" y="100" width="880" height="880" rx="190" fill="#E7E7E1"/>
+  <circle cx="540" cy="540" r="360" fill="#E7B83F"/>
+  <rect x="121" y="375" width="84" height="330" fill="#FF4B7D"/>
+  <rect x="205" y="375" width="34" height="330" fill="#00A0AE"/>
+  <path fill="#16182B" d="M295 433H412L452 553L492 433H604V640H530V500L482 640H414L365 500V640H295Z"/>
+  <path fill="#16182B" d="M638 433H755L795 553L835 433H947V640H873V500L825 640H757L708 500V640H638Z"/>
+</svg>

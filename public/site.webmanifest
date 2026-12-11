@@ -1,0 +1,14 @@
+{
+  "name": "Maker Marketplaces",
+  "short_name": "Maker Markets",
+  "description": "Texas craft fairs, art shows, artist alleys and markets, with deadlines and booth fees.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#E7E7E1",
+  "theme_color": "#E7E7E1",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

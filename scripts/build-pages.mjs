@@ -54,6 +54,12 @@ const write = (rel, html) => {
 const FONTS = `<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&family=DM+Mono:wght@400;500&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">`;
 
+const ICONS = `<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#E7E7E1">`;
+
 function head({ title, description, canonical, image, jsonLd, extra = "" }) {
   return `<!doctype html>
 <html lang="en">
@@ -63,6 +69,7 @@ function head({ title, description, canonical, image, jsonLd, extra = "" }) {
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${canonical}">
+${ICONS}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Maker Marketplaces">
 <meta property="og:title" content="${esc(title)}">
