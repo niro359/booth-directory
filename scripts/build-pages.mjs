@@ -358,7 +358,7 @@ function hubTable(heading, rows, dated, firstCol) {
 function hubPage(hub) {
   const { dated, anytime, closed, all } = hubRows(hub);
   const url = SITE + hub.path;
-  const description = `${all.length} ${hub.label === "Monthly markets" ? "Texas monthly markets" : `${hub.label} shows`} taking vendors, with booth fees, deadlines and jury info, checked against organizer pages.${dated[0] ? ` Next deadline: ${fmtShort(dated[0].deadline)}.` : ""}`;
+  const description = `${all.length} ${hub.descNoun || (hub.label === "Monthly markets" ? "Texas monthly markets" : `${hub.label} shows`)} taking vendors, with booth fees, deadlines and jury info, checked against organizer pages.${dated[0] ? ` Next deadline: ${fmtShort(dated[0].deadline)}.` : ""}`;
   const jsonLd = {
     "@context": "https://schema.org", "@type": "ItemList", name: hub.title,
     itemListElement: all.map((e, i) => ({ "@type": "ListItem", position: i + 1, url: SITE + eventPath(SLUGS.get(e.id)), name: e.name })),

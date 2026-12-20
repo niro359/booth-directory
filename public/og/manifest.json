@@ -97,5 +97,11 @@
  "funky-finds-spring-fling": "{\"kicker\":\"Craft fair · Fort Worth, TX\",\"title\":\"Funky Finds Spring Fling\",\"facts\":[[\"Apply by\",\"Jan 17\",\"\"],[\"Booth\",\"$200\"],[\"Entry\",\"Juried\"]],\"foot\":\"<b>✓</b> checked Dec 20 · makermarketplaces.com\"}",
  "dfw-fiber-fest": "{\"kicker\":\"Craft fair · Irving, TX\",\"title\":\"DFW Fiber Fest\",\"facts\":[[\"Apply by\",\"Dec 31\",\"\"],[\"Booth\",\"$245\"],[\"Entry\",\"Juried\"]],\"foot\":\"<b>✓</b> checked Dec 20 · makermarketplaces.com\"}",
  "burnet-bluebonnet-festival": "{\"kicker\":\"Craft fair · Burnet, TX\",\"title\":\"Burnet Bluebonnet Festival\",\"facts\":[[\"Apply by\",\"Mar 23\",\"\"],[\"Booth\",\"$225\"],[\"Entry\",\"Juried\"]],\"foot\":\"<b>✓</b> checked Dec 20 · makermarketplaces.com\"}",
- "millhouse-winter-artfest": "{\"kicker\":\"Art fair · McKinney, TX\",\"title\":\"MillHouse Winter ArtFest\",\"facts\":[[\"Apply by\",\"Feb 15\",\"\"],[\"Booth\",\"$225\"],[\"Entry\",\"Juried\"]],\"foot\":\"<b>✓</b> checked Dec 12 · makermarketplaces.com\"}"
+ "millhouse-winter-artfest": "{\"kicker\":\"Art fair · McKinney, TX\",\"title\":\"MillHouse Winter ArtFest\",\"facts\":[[\"Apply by\",\"Feb 15\",\"\"],[\"Booth\",\"$225\"],[\"Entry\",\"Juried\"]],\"foot\":\"<b>✓</b> checked Dec 12 · makermarketplaces.com\"}",
+ "hub-west-texas": "{\"kicker\":\"Texas · vendor applications\",\"titleHtml\":\"West Texas &amp; Panhandle <em>markets</em>\",\"facts\":[[\"Taking vendors\",\"6\"],[\"Next deadline\",\"Feb 8\"]],\"size\":80}",
+ "hub-east-texas": "{\"kicker\":\"Texas · vendor applications\",\"titleHtml\":\"East Texas craft fairs &amp; <em>markets</em>\",\"facts\":[[\"Taking vendors\",\"7\"],[\"Next deadline\",\"Feb 1\"]],\"size\":80}",
+ "hub-art-festivals": "{\"kicker\":\"Texas · vendor applications\",\"titleHtml\":\"Texas art festivals taking <em>artists</em>\",\"facts\":[[\"Taking vendors\",\"10\"],[\"Next deadline\",\"Dec 31\"]],\"size\":68}",
+ "hub-spring": "{\"kicker\":\"Texas · vendor applications\",\"titleHtml\":\"Spring 2027 Texas <em>shows</em>\",\"facts\":[[\"Taking vendors\",\"24\"],[\"Next deadline\",\"Dec 31\"]],\"size\":80}",
+ "hub-under-100": "{\"kicker\":\"Texas · vendor applications\",\"titleHtml\":\"Texas booths for <em>$100 or less</em>\",\"facts\":[[\"Taking vendors\",\"14\"],[\"Next deadline\",\"May 6\"]],\"size\":80}",
+ "hub-fiber": "{\"kicker\":\"Texas · vendor applications\",\"titleHtml\":\"Texas fiber <em>festivals</em>\",\"facts\":[[\"Taking vendors\",\"5\"],[\"Next deadline\",\"Dec 31\"]],\"size\":80}"
 }
