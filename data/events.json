@@ -15,9 +15,9 @@
     "juried": false,
     "outdoor": true,
     "tags": ["monthly", "first saturday", "vintage", "handmade"],
-    "desc": "One of the Hill Country's oldest open-air markets, held the first Saturday of each month March–December at Lions Field. Booths are $125 ($75 in summer) and assigned by seniority; new vendors join a rolling waitlist by email.",
+    "desc": "One of the Hill Country's oldest open-air markets, held the first Saturday of each month March–December at Lions Field. Email your products and Texas sales tax permit number to get approved; approved vendors can rent open booths the week before each market for $125 ($75 June–September).",
     "sourceUrl": "https://wimberleymarketday.com/leasing/",
-    "lastVerified": "2026-08-13",
+    "lastVerified": "2026-12-25",
     "status": "verified",
     "recurrence": {
       "anchorWeekday": 6,
@@ -26,7 +26,7 @@
       "activeMonths": [3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
       "deadline": { "type": "rolling" }
     },
-    "notes": "First-Saturday open-air market running March through December. Booth spaces are assigned by seniority, with a rolling waitlist for new vendors. Approval is rolling via email (leasing@wimberleymarketday.com), not a fixed application deadline; booths are typically rented the week before each market day. Pricing is tiered: $125 is the standard monthly rate, with a discounted $75 summer-season rate (roughly Jun-Aug) and a separate $100 Friday-evening rate — this listing's Sept 5 date falls outside the summer window, so $125 is the applicable figure.\n\n2026-11-11: recurrence deadline changed from daysBeforeStart 7 (an estimate) to rolling, matching the rolling email approval described above."
+    "notes": "First-Saturday open-air market running March through December. Booth spaces are assigned by seniority, with a rolling waitlist for new vendors. Approval is rolling via email (leasing@wimberleymarketday.com), not a fixed application deadline; booths are typically rented the week before each market day. Pricing is tiered: $125 is the standard monthly rate, with a discounted $75 summer-season rate (roughly Jun-Aug) and a separate $100 Friday-evening rate — this listing's Sept 5 date falls outside the summer window, so $125 is the applicable figure.\n\n2026-11-11: recurrence deadline changed from daysBeforeStart 7 (an estimate) to rolling, matching the rolling email approval described above.\n2026-12-25: verified on wimberleymarketday.com/leasing: first Saturdays March-December, 7-4; vendors must be approved by email first (product description, links, sales tax permit number); open booths rent to approved vendors the week before for $125, $75 in June-September, or $100 after 6 p.m. Friday and on market morning; annual rentals start February-November. Desc fixed: it said booths are assigned by seniority with a waitlist for new vendors, which the leasing page does not say. Summer rate covers June-September (our note said roughly Jun-Aug)."
   },
   {
     "id": 2,
@@ -713,10 +713,10 @@
     "tags": ["standing market", "convention center", "tourist destination", "gulf coast", "seasonal", "twice yearly"],
     "desc": "Billed as the largest indoor market in South Texas, at the South Padre Island Convention Center each January, with a second show Feb 19–21. Vendors are selected from emailed product photos; email for booth pricing.",
     "sourceUrl": "https://www.spimarketdays.com/",
-    "lastVerified": "2026-11-27",
+    "lastVerified": "2026-12-25",
     "status": "verified",
     "rollingDeadline": true,
-    "notes": "Long-running (25th annual as of the most recent cycle) indoor vendor show at the South Padre Island Convention Center, held twice per winter season: a 3-day January show and a separate 3-day February show (Fri/Sat 9am-5pm, Sun 10am-4pm) - this listing tracks the January date; the February show (confirmed Feb 19-21, 2027) isn't separately reflected here. Described by an independent local news source as \"the largest indoor market in South Texas,\" drawing both local and out-of-state vendors. CONFIRMED: most vendor spaces are indoors, with outdoor spaces under covered structure. Entry is curated - prospective vendors email contact info plus photos of their merchandise for review, not an open first-come booth rental. UNVERIFIED: exact booth fee is not published anywhere online (organizers only take email inquiries) - the $150 shown is an estimate based on comparable multi-day indoor Texas vendor shows, not a confirmed price; email spimarketdays@gmail.com or call (956) 345-5022 to confirm. Public admission is confirmed at $2 (an older article cites $1, suggesting the price has since risen). Attendance is unconfirmed - 8,000 is a rough estimate for a show billed as the region's largest indoor market across a 3-day run.\n\nVerified 2026-10-28 against spimarketdays.com (Jan 22-24 & Feb 19-21, 2027; apply by emailing photos; $2 admission; fee not published).\n\n2026-11-27: verified against spimarketdays.com: Jan 22-24 and Feb 19-21, 2027 (Fri/Sat 9-5, Sun 10-4), SPI Convention Center; apply by emailing photos + description to spimarketdays@gmail.com; booth fee and deadline not published; $2 admission, free parking."
+    "notes": "Long-running (25th annual as of the most recent cycle) indoor vendor show at the South Padre Island Convention Center, held twice per winter season: a 3-day January show and a separate 3-day February show (Fri/Sat 9am-5pm, Sun 10am-4pm) - this listing tracks the January date; the February show (confirmed Feb 19-21, 2027) isn't separately reflected here. Described by an independent local news source as \"the largest indoor market in South Texas,\" drawing both local and out-of-state vendors. CONFIRMED: most vendor spaces are indoors, with outdoor spaces under covered structure. Entry is curated - prospective vendors email contact info plus photos of their merchandise for review, not an open first-come booth rental. UNVERIFIED: exact booth fee is not published anywhere online (organizers only take email inquiries) - the $150 shown is an estimate based on comparable multi-day indoor Texas vendor shows, not a confirmed price; email spimarketdays@gmail.com or call (956) 345-5022 to confirm. Public admission is confirmed at $2 (an older article cites $1, suggesting the price has since risen). Attendance is unconfirmed - 8,000 is a rough estimate for a show billed as the region's largest indoor market across a 3-day run.\n\nVerified 2026-10-28 against spimarketdays.com (Jan 22-24 & Feb 19-21, 2027; apply by emailing photos; $2 admission; fee not published).\n\n2026-11-27: verified against spimarketdays.com: Jan 22-24 and Feb 19-21, 2027 (Fri/Sat 9-5, Sun 10-4), SPI Convention Center; apply by emailing photos + description to spimarketdays@gmail.com; booth fee and deadline not published; $2 admission, free parking.\n2026-12-25: verified on spimarketdays.com: Jan 22-24 and Feb 19-21, 2027 (Fri/Sat 9-5, Sun 10-4), SPI Convention Center; vendors email pictures and a description; $2 admission. Booth fee and deadline still not published."
   },
   {
     "id": 45,
@@ -1137,7 +1137,7 @@
   {
     "state": "TX",
     "admissionFee": 58,
-    "lastVerified": "2026-12-12",
+    "lastVerified": "2026-12-25",
     "status": "verified",
     "id": 73,
     "name": "Anime Dallas",
@@ -1154,7 +1154,7 @@
     "tags": ["anime", "artist alley", "night market", "frisco"],
     "desc": "Anime convention at 7601 Gaylord Pkwy in Frisco, Jan 8-10. Night Market tables are full and Artist Alley ($275) is sold out, but the Artist Alley waitlist and exhibitor booths ($400 inline) take applications through Jan 6; a Texas sales tax ID is required.",
     "sourceUrl": "https://www.eventeny.com/events/anime-dallas-2027-31428/",
-    "notes": "Added 2026-10-28 from organizer's Eventeny page: Jan 8-10, 2027, 7601 Gaylord Pkwy. Night Market $75/night (Fri+Sat), deadline Dec 15, 2026. Artist Alley waitlist $275, deadline Jan 6, 2027, juried for originality/AI. Exhibitor booth $400 inline / $500 corner, deadline Jan 6. 3-day pass $57.85 incl. fees. Attendance is an estimate.\n\nVerified 2026-10-28 against eventeny.com/events/anime-dallas-2027-31428 (organizer page; Jan 8-10, 2027; Night Market $75, deadline Dec 15; 3-day pass $57.85).\n2026-11-24: checked eventeny.com/events/anime-dallas-2027-31428: Night Market ($75/night, deadline Dec 15) now shows 'Applications full'. Artist Alley 'is sold out' with a waitlist application ($275, deadline Jan 06, 2027, juried for originality/AI). Exhibitor booth $400 inline / $500 corner, deadline Jan 06, 2027, open. Changed fee 75 -> 275 and deadline 2026-12-15 -> 2027-01-06 so the card reflects what is still open; desc updated.\n\n2026-12-12: verified against eventeny.com/events/anime-dallas-2027-31428: exhibitor booths ($400 inline / $500 corner) open to Jan 6, 2027; Artist Alley sold out, waitlist open to Jan 6 ($275); Night Market applications full. Fixed the venue: the desc and a tag said 'Gaylord Texan', but the organizer's address is 7601 Gaylord Pkwy, Frisco (the Gaylord Texan resort is in Grapevine). City was already right."
+    "notes": "Added 2026-10-28 from organizer's Eventeny page: Jan 8-10, 2027, 7601 Gaylord Pkwy. Night Market $75/night (Fri+Sat), deadline Dec 15, 2026. Artist Alley waitlist $275, deadline Jan 6, 2027, juried for originality/AI. Exhibitor booth $400 inline / $500 corner, deadline Jan 6. 3-day pass $57.85 incl. fees. Attendance is an estimate.\n\nVerified 2026-10-28 against eventeny.com/events/anime-dallas-2027-31428 (organizer page; Jan 8-10, 2027; Night Market $75, deadline Dec 15; 3-day pass $57.85).\n2026-11-24: checked eventeny.com/events/anime-dallas-2027-31428: Night Market ($75/night, deadline Dec 15) now shows 'Applications full'. Artist Alley 'is sold out' with a waitlist application ($275, deadline Jan 06, 2027, juried for originality/AI). Exhibitor booth $400 inline / $500 corner, deadline Jan 06, 2027, open. Changed fee 75 -> 275 and deadline 2026-12-15 -> 2027-01-06 so the card reflects what is still open; desc updated.\n\n2026-12-12: verified against eventeny.com/events/anime-dallas-2027-31428: exhibitor booths ($400 inline / $500 corner) open to Jan 6, 2027; Artist Alley sold out, waitlist open to Jan 6 ($275); Night Market applications full. Fixed the venue: the desc and a tag said 'Gaylord Texan', but the organizer's address is 7601 Gaylord Pkwy, Frisco (the Gaylord Texan resort is in Grapevine). City was already right.\n2026-12-25: verified on eventeny.com/events/anime-dallas-2027-31428: two applications still open, both to Jan 6, 2027: exhibitor booth ($400 inline / $500 corner) and the Artist Alley waitlist ($275; Texas sales tax ID required). The page counts 2 active applications, so Night Market is closed."
   },
   {
     "state": "TX",
@@ -1675,7 +1675,7 @@
   {
     "state": "TX",
     "status": "verified",
-    "lastVerified": "2026-12-15",
+    "lastVerified": "2026-12-25",
     "id": 96,
     "name": "McKinney Arts in Bloom",
     "org": "McKinney Main Street",
@@ -1686,13 +1686,13 @@
     "deadline": "2027-01-22",
     "fee": 395,
     "admissionFee": 0,
-    "attendance": 30000,
+    "attendance": 52000,
     "juried": true,
     "outdoor": true,
     "tags": ["fine art", "jury", "historic downtown", "free admission", "dfw"],
     "desc": "Juried spring art festival with 100+ artists on the tree-lined streets around McKinney's historic courthouse square. Booths $395 with free basic electricity; $25 application by Jan 22.",
     "sourceUrl": "https://www.zapplication.org/event-info.php?ID=14635",
-    "notes": "Added 2026-11-09; verified against ZAPP event 14635: Apr 9-11, 2027, Downtown McKinney; deadline Jan 22, 2027; jury Jan 25-Feb 15; notify Feb 22; single $395, corner $550, double $875; tent rental $350; free admission and parking. Attendance is an estimate.\n\n2026-12-01: verified against ZAPP 14635: Apr 9-11, 2027; deadline Fri Jan 22, 2027; jury Jan 25-Feb 15; single $395, corner $550, double $875; basic electricity included; $25 application fee.\n2026-12-15: verified on ZAPP 14635: Apr 9-11, 2027; deadline Fri Jan 22, 2027; single $395, corner $550, double $875; tent rental $350; $25 per application; booth payment due Mar 11."
+    "notes": "Added 2026-11-09; verified against ZAPP event 14635: Apr 9-11, 2027, Downtown McKinney; deadline Jan 22, 2027; jury Jan 25-Feb 15; notify Feb 22; single $395, corner $550, double $875; tent rental $350; free admission and parking. Attendance is an estimate.\n\n2026-12-01: verified against ZAPP 14635: Apr 9-11, 2027; deadline Fri Jan 22, 2027; jury Jan 25-Feb 15; single $395, corner $550, double $875; basic electricity included; $25 application fee.\n2026-12-15: verified on ZAPP 14635: Apr 9-11, 2027; deadline Fri Jan 22, 2027; single $395, corner $550, double $875; tent rental $350; $25 per application; booth payment due Mar 11.\n2026-12-25: verified on ZAPP 14635: Apr 9-11, 2027; deadline Fri Jan 22, 2027; jury Jan 25-Feb 15; notification Feb 22; booth payment due Mar 11; $25 application fee. Booth prices not re-read. Attendance 30,000 (our estimate) -> 52,000, the organizer's estimate on ZAPP."
   },
   {
     "state": "TX",
@@ -1946,58 +1946,58 @@
     "state": "TX",
     "admissionFee": null,
     "status": "verified",
-    "lastVerified": "2026-11-09",
+    "lastVerified": "2026-12-25",
     "id": 107,
     "name": "Cedar Park Market Days",
     "org": "Penny V Productions",
     "city": "Cedar Park",
     "type": "Standing market",
-    "start": "2026-11-21",
-    "end": "2026-11-21",
-    "deadline": "2026-11-21",
+    "start": "2027-02-20",
+    "end": "2027-02-20",
+    "deadline": "2027-02-20",
     "fee": 50,
     "attendance": 2000,
-    "juried": false,
+    "juried": true,
     "outdoor": true,
     "tags": ["monthly", "third saturday", "handmade", "austin area"],
-    "desc": "Third-Saturday artisan and food market in Cedar Park, 10am–3pm, March–May and September–December (no summer markets). Booths are $50 per date, with a holiday market in November.",
-    "sourceUrl": "https://form.jotform.com/253378864571167",
+    "desc": "Third-Saturday artisan and food market in Cedar Park, 10am–3pm, February–May and September–December (no summer markets). Booths are $50 per date; the application needs three product photos and a booth shot. The 2027 application is open.",
+    "sourceUrl": "https://form.jotform.com/263558371947168",
     "recurrence": {
       "anchorWeekday": 6,
       "ordinal": 3,
       "spanDays": 1,
-      "activeMonths": [3, 4, 5, 9, 10, 11, 12],
+      "activeMonths": [2, 3, 4, 5, 9, 10, 11, 12],
       "deadline": { "type": "rolling" }
     },
-    "notes": "Added 2026-11-09; verified against the organizer's 2026 vendor application (Jotform): artisan/crafter or food booth $50, second space +$50; dates Mar 21, Apr 18, May 16, Sep 19, Oct 17, Nov 21 (holiday), Dec 19, 10am-3pm; 'We do not run in the summer.' Same organizer runs Bee Cave and Arboretum markets. 2027 dates assumed to follow the same 3rd-Saturday pattern. Attendance is an estimate."
+    "notes": "Added 2026-11-09; verified against the organizer's 2026 vendor application (Jotform): artisan/crafter or food booth $50, second space +$50; dates Mar 21, Apr 18, May 16, Sep 19, Oct 17, Nov 21 (holiday), Dec 19, 10am-3pm; 'We do not run in the summer.' Same organizer runs Bee Cave and Arboretum markets. 2027 dates assumed to follow the same 3rd-Saturday pattern. Attendance is an estimate.\n2026-12-25: rolled forward to 2027 per pennyvproductions.com and the 2027 vendor application (Jotform 263558371947168): Feb 20, Mar 20, Apr 17, May 15, Sep 18, Oct 16, Nov 20 (holiday market), Dec 18, 10-3; $50 per date, second space +$50. February added to activeMonths; sourceUrl was the 2026 form (253378864571167). juried false -> true: the vendor rules linked from the market page (headed 2025) say the event is juried, and applications without product photos are not approved. No deadline published, so still rolling."
   },
   {
     "state": "TX",
     "admissionFee": null,
     "status": "verified",
-    "lastVerified": "2026-11-09",
+    "lastVerified": "2026-12-25",
     "id": 108,
     "name": "Arboretum Food and Artisan Market",
     "org": "Penny V Productions",
     "city": "Austin",
     "type": "Standing market",
-    "start": "2026-11-14",
-    "end": "2026-11-14",
-    "deadline": "2026-11-14",
+    "start": "2027-01-02",
+    "end": "2027-01-02",
+    "deadline": "2027-01-02",
     "fee": 50,
     "attendance": 2000,
     "juried": false,
     "outdoor": true,
     "tags": ["weekly", "saturday", "north austin", "arboretum", "handmade"],
-    "desc": "Every-Saturday food and artisan market at The Arboretum in North Austin, 11am–3pm. Booths are $50 per date; vendors can book weekly, a set Saturday each month, or individual dates.",
-    "sourceUrl": "https://form.jotform.com/253378446365164",
+    "desc": "Every-Saturday food and artisan market at The Arboretum in North Austin, 10am–2pm. Booths are $50 per date; vendors can book weekly, a set Saturday each month, or individual dates. The 2027 application is open.",
+    "sourceUrl": "https://form.jotform.com/263545178396167",
     "recurrence": {
       "anchorWeekday": 6,
       "frequency": "weekly",
       "spanDays": 1,
       "deadline": { "type": "rolling" }
     },
-    "notes": "Added 2026-11-09; verified against the organizer's 2026 vendor application (Jotform: all vendors $50; every Saturday or 1st-5th Saturday options; holiday evening markets Oct 29 and Dec 10) and the Cedar Park form listing 'Arboretum Food and Artisan Market (Every Saturday 11AM to 3PM)'. Attendance is an estimate."
+    "notes": "Added 2026-11-09; verified against the organizer's 2026 vendor application (Jotform: all vendors $50; every Saturday or 1st-5th Saturday options; holiday evening markets Oct 29 and Dec 10) and the Cedar Park form listing 'Arboretum Food and Artisan Market (Every Saturday 11AM to 3PM)'. Attendance is an estimate.\n2026-12-25: rolled forward to 2027 per pennyvproductions.com and the 2027 vendor application (Jotform 263545178396167): every Saturday from Jan 2, 2027, all vendors $50, first date paid within 3 days of approval. Hours 11-3 -> 10-2 (site and form). sourceUrl was the 2026 form (253378446365164). The form marks Dec 11 as a 4-8 pm Christmas market. No deadline published, so still rolling."
   },
   {
     "state": "TX",
@@ -2162,9 +2162,9 @@
     "tags": ["fiber arts", "yarn", "handmade", "indoor", "free admission", "gulf coast"],
     "desc": "Two-day indoor fiber arts show at the Port Royal Ocean Resort, Feb 5–6, for yarn, fiber and fiber-related crafts. 10x10 booths $200 with tables, chairs and power, assigned in the order paid registrations arrive. No resale goods.",
     "sourceUrl": "https://yellowrosefiberfiesta.com/yellow-rose-on-the-coast/",
-    "lastVerified": "2026-12-01",
+    "lastVerified": "2026-12-25",
     "status": "verified",
-    "notes": "Added 2026-12-01 from the organizer's site (event page, 2027 vendor sign-up and 2027 vendor policy): Feb 5-6, 2027, 10-5 both days, Port Royal Ocean Resort & Conference Center, 6317 TX-361, Port Aransas; free admission. 10x10 $200, 10x20 $390, 10x30 $590, single corner +$10; every vendor also gives one $25 gift certificate. No deadline: booths assigned in order of paid registration, late applications accepted while space lasts, so rollingDeadline. No mass-produced or resale goods; commercial items allowed if fiber-related. Refund rules: 100% to 60 days out, 50% to 45 days, none within 30 (less $25). Attendance is an estimate."
+    "notes": "Added 2026-12-01 from the organizer's site (event page, 2027 vendor sign-up and 2027 vendor policy): Feb 5-6, 2027, 10-5 both days, Port Royal Ocean Resort & Conference Center, 6317 TX-361, Port Aransas; free admission. 10x10 $200, 10x20 $390, 10x30 $590, single corner +$10; every vendor also gives one $25 gift certificate. No deadline: booths assigned in order of paid registration, late applications accepted while space lasts, so rollingDeadline. No mass-produced or resale goods; commercial items allowed if fiber-related. Refund rules: 100% to 60 days out, 50% to 45 days, none within 30 (less $25). Attendance is an estimate.\n2026-12-25: verified on the event page and the 2027 vendor sign-up form (still open): Feb 5-6, 2027, 10-5; 10x10 $200, 10x20 $390, 10x30 $590; free admission. No deadline on either page."
   },
   {
     "id": 115,
@@ -2392,9 +2392,9 @@
     ],
     "desc": "Juried indoor art festival in McKinney's 1910 Cotton Mill, Feb 27–28, 11–5, for original 2D and 3D work. 10x10 booths $325 (two juried artists can split one at $165 each); a few 8x6 spots are $225. Apply by Feb 15; earlier batches hear back Dec 15 and Jan 15.",
     "sourceUrl": "https://millhousefoundation.org/artfest",
-    "lastVerified": "2026-12-12",
+    "lastVerified": "2026-12-25",
     "status": "verified",
-    "notes": "Added 2026-12-12 from millhousefoundation.org/artfest and its Winter 2027 submission form (millhousemckinney.wufoo.com/forms/zey2z050lwgeoi): Sat-Sun Feb 27-28, 2027, 11-5, McKinney Cotton Mill, free to attend. Deadline Feb 15. Notifications: applied Nov 25-Dec 14, told Dec 15; Dec 15-Jan 14, told Jan 15; after Jan 15, on receipt. Fees: 10x10 $325, split $165 each, member 10x10 $260 (split $130), 8x6 in the MillHouse Create room $225 (limited, no tent needed, no splitting); fee set to 225, the lowest full booth open to non-members. White 10x10 tent or canopy required indoors except in the Create room; no tables provided. Juried; original art by the artist, prints only as a small share; no resale, candles, food, perfume or plants. The same page lists Summer ArtFest Aug 21-22, 2027 and Winter ArtFest Feb 26-27, 2028 (applications not open). Attendance is an estimate (not published). Separate from MillHouse Makers Market (#100). Re-checked 2026-12-20: artfest page still shows Feb 27-28, 2027, 11-5, at the Cotton Mill with an Apply Now link; deadline and fees are on the Wufoo form (checked Dec 12), not the page."
+    "notes": "Added 2026-12-12 from millhousefoundation.org/artfest and its Winter 2027 submission form (millhousemckinney.wufoo.com/forms/zey2z050lwgeoi): Sat-Sun Feb 27-28, 2027, 11-5, McKinney Cotton Mill, free to attend. Deadline Feb 15. Notifications: applied Nov 25-Dec 14, told Dec 15; Dec 15-Jan 14, told Jan 15; after Jan 15, on receipt. Fees: 10x10 $325, split $165 each, member 10x10 $260 (split $130), 8x6 in the MillHouse Create room $225 (limited, no tent needed, no splitting); fee set to 225, the lowest full booth open to non-members. White 10x10 tent or canopy required indoors except in the Create room; no tables provided. Juried; original art by the artist, prints only as a small share; no resale, candles, food, perfume or plants. The same page lists Summer ArtFest Aug 21-22, 2027 and Winter ArtFest Feb 26-27, 2028 (applications not open). Attendance is an estimate (not published). Separate from MillHouse Makers Market (#100). Re-checked 2026-12-20: artfest page still shows Feb 27-28, 2027, 11-5, at the Cotton Mill with an Apply Now link; deadline and fees are on the Wufoo form (checked Dec 12), not the page.\n2026-12-25: verified on millhousefoundation.org/artfest and the Winter 2027 Wufoo form: Feb 27-28, 2027, 11-5; deadline Feb 15; 10x10 $325, split $165, 8x6 in MillHouse Create $225; applications sent Dec 15-Jan 14 hear back Jan 15, later ones on receipt."
   },
   {
     "id": 123,
